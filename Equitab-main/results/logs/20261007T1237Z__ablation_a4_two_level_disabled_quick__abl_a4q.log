@@ -1,0 +1,12 @@
+[12:39:18] experiment abl_a4q config='ablation_a4_two_level_disabled_quick'
+[12:39:18] commit=67e2fc45c4110cf438bb7d692640d5f8b6333bed dirty=True
+[12:39:18] environment={"cpu_count": 2, "machine": "x86_64", "ortools_version": "9.15.6755", "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35", "processor": "x86_64", "python_version": "3.10.12"}
+[12:39:18] WARNING working tree has uncommitted changes: this result cannot be reproduced from the recorded commit alone
+[12:39:18] 2 cells planned
+[12:39:18] cell 1/2 syn_c5_s40/proposed_mcs_owa/course/lambda=0.5/rep=0
+[12:39:18]   provisioned syn_c5_s40: {"classes": 10, "conflict_pairs": 45, "courses": 5, "distributions": 0, "rooms": 3, "student_class_vars": 160, "students": 40} induction=capacity tightening at beta=0.550
+[12:39:18]   baseline feasibility probe: INFEASIBLE in 0.00s
+[12:39:19]   -> status=completed cardinality=1 efficiency=3.0 owa=0.7682926829268294 truncated=True wall=0.85s
+[12:39:19] cell 2/2 syn_c5_s40/proposed_mcs_owa/student/lambda=0.5/rep=0
+[12:40:21]   -> status=infeasible_unrepaired cardinality=None efficiency=None owa=None truncated=True wall=61.60s
+[12:40:21] done: 2 records in 62.5s -> results/raw/20261007T1237Z__ablation_a4_two_level_disabled_quick__abl_a4q.jsonl

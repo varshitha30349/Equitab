@@ -1,0 +1,957 @@
+<?xml version="1.0" ?>
+<problem name="syn1" nrDays="5" nrWeeks="1" slotsPerDay="288">
+  <optimization time="1" room="1" distribution="1" student="1"/>
+  <rooms>
+    <room id="R1" capacity="40"/>
+    <room id="R2" capacity="40"/>
+    <room id="R3" capacity="40"/>
+    <room id="R4" capacity="40"/>
+    <room id="R5" capacity="40"/>
+    <room id="R6" capacity="40"/>
+  </rooms>
+  <courses>
+    <course id="C1">
+      <config id="C1_F1">
+        <subpart id="C1_P1">
+          <class id="C1_P1_S1" limit="40">
+            <room id="R1" penalty="0"/>
+            <room id="R2" penalty="2"/>
+            <room id="R3" penalty="0"/>
+            <room id="R4" penalty="1"/>
+            <room id="R5" penalty="0"/>
+            <room id="R6" penalty="1"/>
+            <time days="00001" start="90" length="12" weeks="1" penalty="0"/>
+            <time days="00100" start="114" length="12" weeks="1" penalty="3"/>
+            <time days="00100" start="126" length="12" weeks="1" penalty="0"/>
+            <time days="00010" start="114" length="12" weeks="1" penalty="3"/>
+            <time days="00100" start="90" length="12" weeks="1" penalty="3"/>
+            <time days="01000" start="90" length="12" weeks="1" penalty="0"/>
+          </class>
+          <class id="C1_P1_S2" limit="40">
+            <room id="R1" penalty="2"/>
+            <room id="R2" penalty="1"/>
+            <room id="R3" penalty="1"/>
+            <room id="R4" penalty="2"/>
+            <room id="R5" penalty="0"/>
+            <room id="R6" penalty="2"/>
+            <time days="10000" start="126" length="12" weeks="1" penalty="0"/>
+            <time days="00001" start="138" length="12" weeks="1" penalty="3"/>
+            <time days="01000" start="138" length="12" weeks="1" penalty="1"/>
+            <time days="10000" start="90" length="12" weeks="1" penalty="3"/>
+            <time days="00001" start="114" length="12" weeks="1" penalty="0"/>
+            <time days="00001" start="102" length="12" weeks="1" penalty="1"/>
+          </class>
+        </subpart>
+      </config>
+    </course>
+    <course id="C2">
+      <config id="C2_F1">
+        <subpart id="C2_P1">
+          <class id="C2_P1_S1" limit="40">
+            <room id="R1" penalty="1"/>
+            <room id="R2" penalty="1"/>
+            <room id="R3" penalty="2"/>
+            <room id="R4" penalty="0"/>
+            <room id="R5" penalty="1"/>
+            <room id="R6" penalty="0"/>
+            <time days="00010" start="126" length="12" weeks="1" penalty="3"/>
+            <time days="01000" start="102" length="12" weeks="1" penalty="0"/>
+            <time days="00001" start="90" length="12" weeks="1" penalty="1"/>
+            <time days="00100" start="114" length="12" weeks="1" penalty="2"/>
+            <time days="01000" start="126" length="12" weeks="1" penalty="0"/>
+            <time days="10000" start="90" length="12" weeks="1" penalty="2"/>
+          </class>
+          <class id="C2_P1_S2" limit="40">
+            <room id="R1" penalty="2"/>
+            <room id="R2" penalty="2"/>
+            <room id="R3" penalty="2"/>
+            <room id="R4" penalty="1"/>
+            <room id="R5" penalty="2"/>
+            <room id="R6" penalty="2"/>
+            <time days="01000" start="90" length="12" weeks="1" penalty="3"/>
+            <time days="01000" start="126" length="12" weeks="1" penalty="0"/>
+            <time days="00001" start="138" length="12" weeks="1" penalty="3"/>
+            <time days="00010" start="90" length="12" weeks="1" penalty="1"/>
+            <time days="00100" start="126" length="12" weeks="1" penalty="3"/>
+            <time days="00100" start="138" length="12" weeks="1" penalty="3"/>
+          </class>
+        </subpart>
+      </config>
+    </course>
+    <course id="C3">
+      <config id="C3_F1">
+        <subpart id="C3_P1">
+          <class id="C3_P1_S1" limit="40">
+            <room id="R1" penalty="2"/>
+            <room id="R2" penalty="0"/>
+            <room id="R3" penalty="1"/>
+            <room id="R4" penalty="2"/>
+            <room id="R5" penalty="2"/>
+            <room id="R6" penalty="2"/>
+            <time days="00010" start="150" length="12" weeks="1" penalty="0"/>
+            <time days="01000" start="150" length="12" weeks="1" penalty="1"/>
+            <time days="10000" start="114" length="12" weeks="1" penalty="3"/>
+            <time days="00100" start="114" length="12" weeks="1" penalty="2"/>
+            <time days="00010" start="126" length="12" weeks="1" penalty="3"/>
+            <time days="00100" start="138" length="12" weeks="1" penalty="0"/>
+          </class>
+          <class id="C3_P1_S2" limit="40">
+            <room id="R1" penalty="1"/>
+            <room id="R2" penalty="0"/>
+            <room id="R3" penalty="1"/>
+            <room id="R4" penalty="2"/>
+            <room id="R5" penalty="2"/>
+            <room id="R6" penalty="2"/>
+            <time days="00010" start="90" length="12" weeks="1" penalty="1"/>
+            <time days="00100" start="90" length="12" weeks="1" penalty="0"/>
+            <time days="00010" start="114" length="12" weeks="1" penalty="1"/>
+            <time days="10000" start="150" length="12" weeks="1" penalty="1"/>
+            <time days="00001" start="114" length="12" weeks="1" penalty="3"/>
+            <time days="00100" start="138" length="12" weeks="1" penalty="2"/>
+          </class>
+        </subpart>
+      </config>
+    </course>
+    <course id="C4">
+      <config id="C4_F1">
+        <subpart id="C4_P1">
+          <class id="C4_P1_S1" limit="40">
+            <room id="R1" penalty="2"/>
+            <room id="R2" penalty="1"/>
+            <room id="R3" penalty="1"/>
+            <room id="R4" penalty="1"/>
+            <room id="R5" penalty="2"/>
+            <room id="R6" penalty="2"/>
+            <time days="00010" start="102" length="12" weeks="1" penalty="1"/>
+            <time days="00010" start="150" length="12" weeks="1" penalty="1"/>
+            <time days="10000" start="90" length="12" weeks="1" penalty="3"/>
+            <time days="00100" start="90" length="12" weeks="1" penalty="0"/>
+            <time days="00001" start="102" length="12" weeks="1" penalty="3"/>
+            <time days="00001" start="138" length="12" weeks="1" penalty="2"/>
+          </class>
+          <class id="C4_P1_S2" limit="40">
+            <room id="R1" penalty="2"/>
+            <room id="R2" penalty="2"/>
+            <room id="R3" penalty="0"/>
+            <room id="R4" penalty="2"/>
+            <room id="R5" penalty="1"/>
+            <room id="R6" penalty="1"/>
+            <time days="00001" start="114" length="12" weeks="1" penalty="2"/>
+            <time days="01000" start="150" length="12" weeks="1" penalty="3"/>
+            <time days="00100" start="102" length="12" weeks="1" penalty="0"/>
+            <time days="00001" start="138" length="12" weeks="1" penalty="1"/>
+            <time days="10000" start="90" length="12" weeks="1" penalty="1"/>
+            <time days="00100" start="150" length="12" weeks="1" penalty="1"/>
+          </class>
+        </subpart>
+      </config>
+    </course>
+    <course id="C5">
+      <config id="C5_F1">
+        <subpart id="C5_P1">
+          <class id="C5_P1_S1" limit="40">
+            <room id="R1" penalty="0"/>
+            <room id="R2" penalty="2"/>
+            <room id="R3" penalty="1"/>
+            <room id="R4" penalty="0"/>
+            <room id="R5" penalty="2"/>
+            <room id="R6" penalty="0"/>
+            <time days="10000" start="114" length="12" weeks="1" penalty="2"/>
+            <time days="00001" start="126" length="12" weeks="1" penalty="1"/>
+            <time days="10000" start="90" length="12" weeks="1" penalty="2"/>
+            <time days="00100" start="114" length="12" weeks="1" penalty="0"/>
+            <time days="00001" start="138" length="12" weeks="1" penalty="1"/>
+            <time days="00001" start="90" length="12" weeks="1" penalty="2"/>
+          </class>
+          <class id="C5_P1_S2" limit="40">
+            <room id="R1" penalty="1"/>
+            <room id="R2" penalty="0"/>
+            <room id="R3" penalty="0"/>
+            <room id="R4" penalty="0"/>
+            <room id="R5" penalty="1"/>
+            <room id="R6" penalty="2"/>
+            <time days="10000" start="150" length="12" weeks="1" penalty="3"/>
+            <time days="00010" start="126" length="12" weeks="1" penalty="2"/>
+            <time days="01000" start="114" length="12" weeks="1" penalty="3"/>
+            <time days="00010" start="114" length="12" weeks="1" penalty="3"/>
+            <time days="00010" start="138" length="12" weeks="1" penalty="0"/>
+            <time days="01000" start="126" length="12" weeks="1" penalty="0"/>
+          </class>
+        </subpart>
+      </config>
+    </course>
+    <course id="C6">
+      <config id="C6_F1">
+        <subpart id="C6_P1">
+          <class id="C6_P1_S1" limit="40">
+            <room id="R1" penalty="1"/>
+            <room id="R2" penalty="1"/>
+            <room id="R3" penalty="1"/>
+            <room id="R4" penalty="1"/>
+            <room id="R5" penalty="0"/>
+            <room id="R6" penalty="1"/>
+            <time days="10000" start="126" length="12" weeks="1" penalty="3"/>
+            <time days="01000" start="114" length="12" weeks="1" penalty="0"/>
+            <time days="00010" start="150" length="12" weeks="1" penalty="1"/>
+            <time days="00100" start="138" length="12" weeks="1" penalty="0"/>
+            <time days="01000" start="90" length="12" weeks="1" penalty="3"/>
+            <time days="00010" start="102" length="12" weeks="1" penalty="1"/>
+          </class>
+          <class id="C6_P1_S2" limit="40">
+            <room id="R1" penalty="0"/>
+            <room id="R2" penalty="2"/>
+            <room id="R3" penalty="0"/>
+            <room id="R4" penalty="1"/>
+            <room id="R5" penalty="2"/>
+            <room id="R6" penalty="2"/>
+            <time days="00010" start="126" length="12" weeks="1" penalty="3"/>
+            <time days="00100" start="102" length="12" weeks="1" penalty="1"/>
+            <time days="00100" start="150" length="12" weeks="1" penalty="0"/>
+            <time days="00001" start="114" length="12" weeks="1" penalty="3"/>
+            <time days="01000" start="102" length="12" weeks="1" penalty="2"/>
+            <time days="00010" start="114" length="12" weeks="1" penalty="3"/>
+          </class>
+        </subpart>
+      </config>
+    </course>
+    <course id="C7">
+      <config id="C7_F1">
+        <subpart id="C7_P1">
+          <class id="C7_P1_S1" limit="40">
+            <room id="R1" penalty="0"/>
+            <room id="R2" penalty="2"/>
+            <room id="R3" penalty="1"/>
+            <room id="R4" penalty="0"/>
+            <room id="R5" penalty="0"/>
+            <room id="R6" penalty="0"/>
+            <time days="01000" start="126" length="12" weeks="1" penalty="1"/>
+            <time days="10000" start="114" length="12" weeks="1" penalty="3"/>
+            <time days="00001" start="126" length="12" weeks="1" penalty="2"/>
+            <time days="00001" start="138" length="12" weeks="1" penalty="1"/>
+            <time days="00001" start="150" length="12" weeks="1" penalty="0"/>
+            <time days="00001" start="102" length="12" weeks="1" penalty="0"/>
+          </class>
+          <class id="C7_P1_S2" limit="40">
+            <room id="R1" penalty="2"/>
+            <room id="R2" penalty="0"/>
+            <room id="R3" penalty="2"/>
+            <room id="R4" penalty="1"/>
+            <room id="R5" penalty="0"/>
+            <room id="R6" penalty="2"/>
+            <time days="00010" start="102" length="12" weeks="1" penalty="0"/>
+            <time days="00100" start="138" length="12" weeks="1" penalty="1"/>
+            <time days="10000" start="102" length="12" weeks="1" penalty="3"/>
+            <time days="00100" start="90" length="12" weeks="1" penalty="1"/>
+            <time days="01000" start="90" length="12" weeks="1" penalty="3"/>
+            <time days="01000" start="150" length="12" weeks="1" penalty="0"/>
+          </class>
+        </subpart>
+      </config>
+    </course>
+    <course id="C8">
+      <config id="C8_F1">
+        <subpart id="C8_P1">
+          <class id="C8_P1_S1" limit="40">
+            <room id="R1" penalty="2"/>
+            <room id="R2" penalty="1"/>
+            <room id="R3" penalty="1"/>
+            <room id="R4" penalty="2"/>
+            <room id="R5" penalty="1"/>
+            <room id="R6" penalty="0"/>
+            <time days="01000" start="138" length="12" weeks="1" penalty="1"/>
+            <time days="00010" start="102" length="12" weeks="1" penalty="1"/>
+            <time days="00001" start="126" length="12" weeks="1" penalty="2"/>
+            <time days="00100" start="90" length="12" weeks="1" penalty="1"/>
+            <time days="01000" start="126" length="12" weeks="1" penalty="2"/>
+            <time days="10000" start="90" length="12" weeks="1" penalty="3"/>
+          </class>
+          <class id="C8_P1_S2" limit="40">
+            <room id="R1" penalty="0"/>
+            <room id="R2" penalty="1"/>
+            <room id="R3" penalty="2"/>
+            <room id="R4" penalty="0"/>
+            <room id="R5" penalty="1"/>
+            <room id="R6" penalty="2"/>
+            <time days="01000" start="150" length="12" weeks="1" penalty="1"/>
+            <time days="00001" start="138" length="12" weeks="1" penalty="0"/>
+            <time days="00001" start="114" length="12" weeks="1" penalty="0"/>
+            <time days="00010" start="126" length="12" weeks="1" penalty="0"/>
+            <time days="00100" start="150" length="12" weeks="1" penalty="1"/>
+            <time days="00100" start="126" length="12" weeks="1" penalty="1"/>
+          </class>
+        </subpart>
+      </config>
+    </course>
+    <course id="C9">
+      <config id="C9_F1">
+        <subpart id="C9_P1">
+          <class id="C9_P1_S1" limit="40">
+            <room id="R1" penalty="0"/>
+            <room id="R2" penalty="2"/>
+            <room id="R3" penalty="0"/>
+            <room id="R4" penalty="1"/>
+            <room id="R5" penalty="1"/>
+            <room id="R6" penalty="2"/>
+            <time days="00100" start="138" length="12" weeks="1" penalty="0"/>
+            <time days="00001" start="114" length="12" weeks="1" penalty="2"/>
+            <time days="01000" start="114" length="12" weeks="1" penalty="1"/>
+            <time days="01000" start="150" length="12" weeks="1" penalty="3"/>
+            <time days="01000" start="138" length="12" weeks="1" penalty="1"/>
+            <time days="00001" start="102" length="12" weeks="1" penalty="0"/>
+          </class>
+          <class id="C9_P1_S2" limit="40">
+            <room id="R1" penalty="1"/>
+            <room id="R2" penalty="0"/>
+            <room id="R3" penalty="1"/>
+            <room id="R4" penalty="0"/>
+            <room id="R5" penalty="1"/>
+            <room id="R6" penalty="0"/>
+            <time days="00001" start="114" length="12" weeks="1" penalty="3"/>
+            <time days="10000" start="138" length="12" weeks="1" penalty="0"/>
+            <time days="01000" start="138" length="12" weeks="1" penalty="1"/>
+            <time days="10000" start="126" length="12" weeks="1" penalty="0"/>
+            <time days="00010" start="102" length="12" weeks="1" penalty="2"/>
+            <time days="00010" start="90" length="12" weeks="1" penalty="2"/>
+          </class>
+        </subpart>
+      </config>
+    </course>
+    <course id="C10">
+      <config id="C10_F1">
+        <subpart id="C10_P1">
+          <class id="C10_P1_S1" limit="40">
+            <room id="R1" penalty="1"/>
+            <room id="R2" penalty="2"/>
+            <room id="R3" penalty="2"/>
+            <room id="R4" penalty="0"/>
+            <room id="R5" penalty="1"/>
+            <room id="R6" penalty="1"/>
+            <time days="10000" start="126" length="12" weeks="1" penalty="0"/>
+            <time days="00001" start="102" length="12" weeks="1" penalty="0"/>
+            <time days="10000" start="102" length="12" weeks="1" penalty="3"/>
+            <time days="00001" start="114" length="12" weeks="1" penalty="0"/>
+            <time days="01000" start="126" length="12" weeks="1" penalty="0"/>
+            <time days="10000" start="90" length="12" weeks="1" penalty="1"/>
+          </class>
+          <class id="C10_P1_S2" limit="40">
+            <room id="R1" penalty="0"/>
+            <room id="R2" penalty="2"/>
+            <room id="R3" penalty="1"/>
+            <room id="R4" penalty="0"/>
+            <room id="R5" penalty="0"/>
+            <room id="R6" penalty="1"/>
+            <time days="10000" start="150" length="12" weeks="1" penalty="3"/>
+            <time days="00010" start="126" length="12" weeks="1" penalty="3"/>
+            <time days="01000" start="102" length="12" weeks="1" penalty="2"/>
+            <time days="00001" start="150" length="12" weeks="1" penalty="2"/>
+            <time days="00010" start="150" length="12" weeks="1" penalty="3"/>
+            <time days="10000" start="126" length="12" weeks="1" penalty="2"/>
+          </class>
+        </subpart>
+      </config>
+    </course>
+  </courses>
+  <distributions/>
+  <students>
+    <student id="S1">
+      <course id="C2"/>
+      <course id="C4"/>
+      <course id="C6"/>
+      <course id="C1"/>
+    </student>
+    <student id="S2">
+      <course id="C1"/>
+      <course id="C10"/>
+      <course id="C5"/>
+      <course id="C6"/>
+    </student>
+    <student id="S3">
+      <course id="C10"/>
+      <course id="C6"/>
+      <course id="C8"/>
+      <course id="C4"/>
+    </student>
+    <student id="S4">
+      <course id="C6"/>
+      <course id="C7"/>
+      <course id="C2"/>
+      <course id="C1"/>
+    </student>
+    <student id="S5">
+      <course id="C6"/>
+      <course id="C8"/>
+      <course id="C2"/>
+      <course id="C3"/>
+    </student>
+    <student id="S6">
+      <course id="C4"/>
+      <course id="C9"/>
+      <course id="C8"/>
+      <course id="C6"/>
+    </student>
+    <student id="S7">
+      <course id="C6"/>
+      <course id="C5"/>
+      <course id="C3"/>
+      <course id="C9"/>
+    </student>
+    <student id="S8">
+      <course id="C4"/>
+      <course id="C5"/>
+      <course id="C10"/>
+      <course id="C2"/>
+    </student>
+    <student id="S9">
+      <course id="C6"/>
+      <course id="C2"/>
+      <course id="C5"/>
+      <course id="C1"/>
+    </student>
+    <student id="S10">
+      <course id="C8"/>
+      <course id="C2"/>
+      <course id="C6"/>
+      <course id="C9"/>
+    </student>
+    <student id="S11">
+      <course id="C7"/>
+      <course id="C5"/>
+      <course id="C1"/>
+      <course id="C3"/>
+    </student>
+    <student id="S12">
+      <course id="C3"/>
+      <course id="C6"/>
+      <course id="C5"/>
+      <course id="C2"/>
+    </student>
+    <student id="S13">
+      <course id="C6"/>
+      <course id="C2"/>
+      <course id="C9"/>
+      <course id="C8"/>
+    </student>
+    <student id="S14">
+      <course id="C4"/>
+      <course id="C1"/>
+      <course id="C10"/>
+      <course id="C8"/>
+    </student>
+    <student id="S15">
+      <course id="C2"/>
+      <course id="C5"/>
+      <course id="C10"/>
+      <course id="C6"/>
+    </student>
+    <student id="S16">
+      <course id="C2"/>
+      <course id="C1"/>
+      <course id="C9"/>
+      <course id="C3"/>
+    </student>
+    <student id="S17">
+      <course id="C6"/>
+      <course id="C8"/>
+      <course id="C9"/>
+      <course id="C7"/>
+    </student>
+    <student id="S18">
+      <course id="C3"/>
+      <course id="C2"/>
+      <course id="C6"/>
+      <course id="C1"/>
+    </student>
+    <student id="S19">
+      <course id="C9"/>
+      <course id="C3"/>
+      <course id="C10"/>
+      <course id="C7"/>
+    </student>
+    <student id="S20">
+      <course id="C3"/>
+      <course id="C10"/>
+      <course id="C6"/>
+      <course id="C9"/>
+    </student>
+    <student id="S21">
+      <course id="C2"/>
+      <course id="C9"/>
+      <course id="C5"/>
+      <course id="C10"/>
+    </student>
+    <student id="S22">
+      <course id="C4"/>
+      <course id="C3"/>
+      <course id="C1"/>
+      <course id="C7"/>
+    </student>
+    <student id="S23">
+      <course id="C6"/>
+      <course id="C9"/>
+      <course id="C4"/>
+      <course id="C2"/>
+    </student>
+    <student id="S24">
+      <course id="C5"/>
+      <course id="C7"/>
+      <course id="C3"/>
+      <course id="C1"/>
+    </student>
+    <student id="S25">
+      <course id="C4"/>
+      <course id="C5"/>
+      <course id="C2"/>
+      <course id="C6"/>
+    </student>
+    <student id="S26">
+      <course id="C8"/>
+      <course id="C7"/>
+      <course id="C5"/>
+      <course id="C10"/>
+    </student>
+    <student id="S27">
+      <course id="C8"/>
+      <course id="C9"/>
+      <course id="C10"/>
+      <course id="C1"/>
+    </student>
+    <student id="S28">
+      <course id="C7"/>
+      <course id="C6"/>
+      <course id="C3"/>
+      <course id="C8"/>
+    </student>
+    <student id="S29">
+      <course id="C8"/>
+      <course id="C1"/>
+      <course id="C7"/>
+      <course id="C5"/>
+    </student>
+    <student id="S30">
+      <course id="C1"/>
+      <course id="C10"/>
+      <course id="C6"/>
+      <course id="C5"/>
+    </student>
+    <student id="S31">
+      <course id="C3"/>
+      <course id="C10"/>
+      <course id="C9"/>
+      <course id="C8"/>
+    </student>
+    <student id="S32">
+      <course id="C5"/>
+      <course id="C7"/>
+      <course id="C9"/>
+      <course id="C2"/>
+    </student>
+    <student id="S33">
+      <course id="C10"/>
+      <course id="C2"/>
+      <course id="C4"/>
+      <course id="C8"/>
+    </student>
+    <student id="S34">
+      <course id="C1"/>
+      <course id="C3"/>
+      <course id="C6"/>
+      <course id="C5"/>
+    </student>
+    <student id="S35">
+      <course id="C8"/>
+      <course id="C4"/>
+      <course id="C9"/>
+      <course id="C3"/>
+    </student>
+    <student id="S36">
+      <course id="C8"/>
+      <course id="C10"/>
+      <course id="C4"/>
+      <course id="C6"/>
+    </student>
+    <student id="S37">
+      <course id="C7"/>
+      <course id="C6"/>
+      <course id="C5"/>
+      <course id="C9"/>
+    </student>
+    <student id="S38">
+      <course id="C4"/>
+      <course id="C1"/>
+      <course id="C2"/>
+      <course id="C7"/>
+    </student>
+    <student id="S39">
+      <course id="C9"/>
+      <course id="C6"/>
+      <course id="C3"/>
+      <course id="C5"/>
+    </student>
+    <student id="S40">
+      <course id="C4"/>
+      <course id="C5"/>
+      <course id="C9"/>
+      <course id="C6"/>
+    </student>
+    <student id="S41">
+      <course id="C5"/>
+      <course id="C9"/>
+      <course id="C6"/>
+      <course id="C2"/>
+    </student>
+    <student id="S42">
+      <course id="C8"/>
+      <course id="C2"/>
+      <course id="C9"/>
+      <course id="C5"/>
+    </student>
+    <student id="S43">
+      <course id="C9"/>
+      <course id="C7"/>
+      <course id="C3"/>
+      <course id="C2"/>
+    </student>
+    <student id="S44">
+      <course id="C5"/>
+      <course id="C7"/>
+      <course id="C4"/>
+      <course id="C10"/>
+    </student>
+    <student id="S45">
+      <course id="C1"/>
+      <course id="C8"/>
+      <course id="C7"/>
+      <course id="C6"/>
+    </student>
+    <student id="S46">
+      <course id="C6"/>
+      <course id="C7"/>
+      <course id="C3"/>
+      <course id="C5"/>
+    </student>
+    <student id="S47">
+      <course id="C1"/>
+      <course id="C9"/>
+      <course id="C2"/>
+      <course id="C7"/>
+    </student>
+    <student id="S48">
+      <course id="C5"/>
+      <course id="C2"/>
+      <course id="C10"/>
+      <course id="C6"/>
+    </student>
+    <student id="S49">
+      <course id="C2"/>
+      <course id="C3"/>
+      <course id="C10"/>
+      <course id="C4"/>
+    </student>
+    <student id="S50">
+      <course id="C4"/>
+      <course id="C7"/>
+      <course id="C9"/>
+      <course id="C10"/>
+    </student>
+    <student id="S51">
+      <course id="C3"/>
+      <course id="C6"/>
+      <course id="C8"/>
+      <course id="C2"/>
+    </student>
+    <student id="S52">
+      <course id="C10"/>
+      <course id="C8"/>
+      <course id="C4"/>
+      <course id="C1"/>
+    </student>
+    <student id="S53">
+      <course id="C7"/>
+      <course id="C9"/>
+      <course id="C10"/>
+      <course id="C1"/>
+    </student>
+    <student id="S54">
+      <course id="C5"/>
+      <course id="C10"/>
+      <course id="C4"/>
+      <course id="C8"/>
+    </student>
+    <student id="S55">
+      <course id="C9"/>
+      <course id="C1"/>
+      <course id="C4"/>
+      <course id="C5"/>
+    </student>
+    <student id="S56">
+      <course id="C8"/>
+      <course id="C1"/>
+      <course id="C9"/>
+      <course id="C6"/>
+    </student>
+    <student id="S57">
+      <course id="C10"/>
+      <course id="C4"/>
+      <course id="C5"/>
+      <course id="C2"/>
+    </student>
+    <student id="S58">
+      <course id="C3"/>
+      <course id="C5"/>
+      <course id="C10"/>
+      <course id="C9"/>
+    </student>
+    <student id="S59">
+      <course id="C4"/>
+      <course id="C5"/>
+      <course id="C9"/>
+      <course id="C8"/>
+    </student>
+    <student id="S60">
+      <course id="C5"/>
+      <course id="C8"/>
+      <course id="C3"/>
+      <course id="C10"/>
+    </student>
+    <student id="S61">
+      <course id="C6"/>
+      <course id="C8"/>
+      <course id="C7"/>
+      <course id="C9"/>
+    </student>
+    <student id="S62">
+      <course id="C2"/>
+      <course id="C4"/>
+      <course id="C7"/>
+      <course id="C10"/>
+    </student>
+    <student id="S63">
+      <course id="C5"/>
+      <course id="C2"/>
+      <course id="C1"/>
+      <course id="C8"/>
+    </student>
+    <student id="S64">
+      <course id="C10"/>
+      <course id="C1"/>
+      <course id="C5"/>
+      <course id="C6"/>
+    </student>
+    <student id="S65">
+      <course id="C3"/>
+      <course id="C2"/>
+      <course id="C6"/>
+      <course id="C5"/>
+    </student>
+    <student id="S66">
+      <course id="C5"/>
+      <course id="C7"/>
+      <course id="C6"/>
+      <course id="C9"/>
+    </student>
+    <student id="S67">
+      <course id="C9"/>
+      <course id="C6"/>
+      <course id="C1"/>
+      <course id="C8"/>
+    </student>
+    <student id="S68">
+      <course id="C8"/>
+      <course id="C10"/>
+      <course id="C6"/>
+      <course id="C3"/>
+    </student>
+    <student id="S69">
+      <course id="C9"/>
+      <course id="C7"/>
+      <course id="C6"/>
+      <course id="C10"/>
+    </student>
+    <student id="S70">
+      <course id="C10"/>
+      <course id="C8"/>
+      <course id="C2"/>
+      <course id="C6"/>
+    </student>
+    <student id="S71">
+      <course id="C7"/>
+      <course id="C10"/>
+      <course id="C4"/>
+      <course id="C5"/>
+    </student>
+    <student id="S72">
+      <course id="C1"/>
+      <course id="C5"/>
+      <course id="C4"/>
+      <course id="C8"/>
+    </student>
+    <student id="S73">
+      <course id="C10"/>
+      <course id="C9"/>
+      <course id="C7"/>
+      <course id="C6"/>
+    </student>
+    <student id="S74">
+      <course id="C5"/>
+      <course id="C3"/>
+      <course id="C8"/>
+      <course id="C10"/>
+    </student>
+    <student id="S75">
+      <course id="C9"/>
+      <course id="C4"/>
+      <course id="C6"/>
+      <course id="C5"/>
+    </student>
+    <student id="S76">
+      <course id="C1"/>
+      <course id="C7"/>
+      <course id="C9"/>
+      <course id="C4"/>
+    </student>
+    <student id="S77">
+      <course id="C6"/>
+      <course id="C2"/>
+      <course id="C8"/>
+      <course id="C10"/>
+    </student>
+    <student id="S78">
+      <course id="C4"/>
+      <course id="C5"/>
+      <course id="C1"/>
+      <course id="C10"/>
+    </student>
+    <student id="S79">
+      <course id="C3"/>
+      <course id="C7"/>
+      <course id="C5"/>
+      <course id="C9"/>
+    </student>
+    <student id="S80">
+      <course id="C3"/>
+      <course id="C2"/>
+      <course id="C1"/>
+      <course id="C10"/>
+    </student>
+    <student id="S81">
+      <course id="C5"/>
+      <course id="C7"/>
+      <course id="C10"/>
+      <course id="C2"/>
+    </student>
+    <student id="S82">
+      <course id="C8"/>
+      <course id="C5"/>
+      <course id="C10"/>
+      <course id="C2"/>
+    </student>
+    <student id="S83">
+      <course id="C8"/>
+      <course id="C9"/>
+      <course id="C1"/>
+      <course id="C3"/>
+    </student>
+    <student id="S84">
+      <course id="C9"/>
+      <course id="C2"/>
+      <course id="C7"/>
+      <course id="C1"/>
+    </student>
+    <student id="S85">
+      <course id="C6"/>
+      <course id="C2"/>
+      <course id="C8"/>
+      <course id="C1"/>
+    </student>
+    <student id="S86">
+      <course id="C3"/>
+      <course id="C9"/>
+      <course id="C10"/>
+      <course id="C6"/>
+    </student>
+    <student id="S87">
+      <course id="C2"/>
+      <course id="C7"/>
+      <course id="C5"/>
+      <course id="C8"/>
+    </student>
+    <student id="S88">
+      <course id="C5"/>
+      <course id="C4"/>
+      <course id="C9"/>
+      <course id="C2"/>
+    </student>
+    <student id="S89">
+      <course id="C6"/>
+      <course id="C5"/>
+      <course id="C2"/>
+      <course id="C1"/>
+    </student>
+    <student id="S90">
+      <course id="C9"/>
+      <course id="C6"/>
+      <course id="C8"/>
+      <course id="C5"/>
+    </student>
+    <student id="S91">
+      <course id="C9"/>
+      <course id="C1"/>
+      <course id="C3"/>
+      <course id="C8"/>
+    </student>
+    <student id="S92">
+      <course id="C9"/>
+      <course id="C5"/>
+      <course id="C6"/>
+      <course id="C10"/>
+    </student>
+    <student id="S93">
+      <course id="C4"/>
+      <course id="C7"/>
+      <course id="C9"/>
+      <course id="C2"/>
+    </student>
+    <student id="S94">
+      <course id="C8"/>
+      <course id="C5"/>
+      <course id="C6"/>
+      <course id="C10"/>
+    </student>
+    <student id="S95">
+      <course id="C4"/>
+      <course id="C5"/>
+      <course id="C10"/>
+      <course id="C7"/>
+    </student>
+    <student id="S96">
+      <course id="C1"/>
+      <course id="C7"/>
+      <course id="C6"/>
+      <course id="C4"/>
+    </student>
+    <student id="S97">
+      <course id="C4"/>
+      <course id="C5"/>
+      <course id="C10"/>
+      <course id="C1"/>
+    </student>
+    <student id="S98">
+      <course id="C3"/>
+      <course id="C8"/>
+      <course id="C10"/>
+      <course id="C5"/>
+    </student>
+    <student id="S99">
+      <course id="C5"/>
+      <course id="C8"/>
+      <course id="C3"/>
+      <course id="C2"/>
+    </student>
+    <student id="S100">
+      <course id="C3"/>
+      <course id="C8"/>
+      <course id="C6"/>
+      <course id="C10"/>
+    </student>
+  </students>
+</problem>

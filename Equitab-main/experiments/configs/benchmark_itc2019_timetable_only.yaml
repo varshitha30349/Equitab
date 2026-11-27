@@ -1,0 +1,70 @@
+# PRE-REGISTERED under the Phase 4A.5 protocol amendment. Do not edit to chase
+# a result: the induction, the granularity, the lambda sweep and the resource
+# limits are the frozen experimental contract in
+# docs/itc2019-experimental-protocol.md.
+#
+# NOT RUNNABLE IN THE AUTHORING SESSION. See docs/benchmark-execution-runbook.md
+# for why and for the exact commands; the matrix needs a persistent host.
+#
+# The 8 legitimate zero-student (timetable-only) official instances. NO
+# induction: capacity tightening acts on student demand, and these instances
+# have no students, so inducing here would be a no-op dressed up as a
+# treatment. Every per-student equity field is recorded as NOT APPLICABLE.
+name: benchmark_itc2019_timetable_only
+description: >
+  The 8 zero-student official ITC-2019 instances under the EQUITAB modeled
+  constraint subset, five methods, two-level diagnosis, no induction. Equity
+  metrics are NOT APPLICABLE by construction. RQ1, RQ5, RQ6.
+
+seed: 0
+workers: 2
+overlap_encoding: hybrid
+
+instances:
+  - label: bet-sum18
+    source: benchmark
+    path: data/itc2019/bet-sum18.xml
+  - label: iku-fal17
+    source: benchmark
+    path: data/itc2019/iku-fal17.xml
+  - label: iku-spr18
+    source: benchmark
+    path: data/itc2019/iku-spr18.xml
+  - label: lums-fal17
+    source: benchmark
+    path: data/itc2019/lums-fal17.xml
+  - label: lums-spr18
+    source: benchmark
+    path: data/itc2019/lums-spr18.xml
+  - label: lums-sum17
+    source: benchmark
+    path: data/itc2019/lums-sum17.xml
+  - label: tg-fal17
+    source: benchmark
+    path: data/itc2019/tg-fal17.xml
+  - label: tg-spr18
+    source: benchmark
+    path: data/itc2019/tg-spr18.xml
+
+methods:
+  - b1_weighted_elastic
+  - b2_solver_default
+  - b3_min_cardinality_mcs
+  - b4_two_stage
+  - proposed_mcs_owa
+
+granularities: [two_level]
+lambdas: [0.0, 0.25, 0.5, 0.75, 1.0]
+diagnosis_method: deletion
+owa_scheme: decreasing
+
+budgets:
+  solve_time_limit_seconds: 60
+  call_time_limit_seconds: 30
+  construction_time_limit_seconds: 600
+  diagnosis_budget_seconds: 900
+  repair_budget_seconds: 600
+  max_candidates: 5
+  duplicate_patience: 3
+
+repeats: 1

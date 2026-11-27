@@ -1,0 +1,8 @@
+[11:19:21] experiment 6368420647e5 config='lambda_sweep'
+[11:19:21] commit=67e2fc45c4110cf438bb7d692640d5f8b6333bed dirty=True
+[11:19:21] environment={"cpu_count": 2, "machine": "x86_64", "ortools_version": "9.15.6755", "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35", "processor": "x86_64", "python_version": "3.10.12"}
+[11:19:21] WARNING working tree has uncommitted changes: this result cannot be reproduced from the recorded commit alone
+[11:19:21] 5 cells planned
+[11:19:21] cell 1/5 syn_c5_s40/proposed_mcs_owa/two_level/lambda=0.0/rep=0
+[11:19:21]   provisioned syn_c5_s40: {"classes": 10, "conflict_pairs": 45, "courses": 5, "distributions": 0, "rooms": 3, "student_class_vars": 160, "students": 40} induction=capacity tightening at beta=0.550
+[11:19:21]   baseline feasibility probe: INFEASIBLE in 0.00s

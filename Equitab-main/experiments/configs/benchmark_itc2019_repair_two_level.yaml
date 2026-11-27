@@ -1,0 +1,242 @@
+# PRE-REGISTERED under the Phase 4A.5 protocol amendment. Do not edit to chase
+# a result: the induction, the granularity, the lambda sweep and the resource
+# limits are the frozen experimental contract in
+# docs/itc2019-experimental-protocol.md.
+#
+# NOT RUNNABLE IN THE AUTHORING SESSION. See docs/benchmark-execution-runbook.md
+# for why and for the exact commands; the matrix needs a persistent host.
+#
+# PRIMARY repair experiment: 28 student-bearing official instances, controlled
+# capacity-tightening induction at the FIXED pre-registered beta = 0.9, and
+# two-level diagnosis as the primary strategy.
+name: benchmark_itc2019_repair_two_level
+description: >
+  Primary ITC-2019 repair experiment. 28 student-bearing official instances
+  under the EQUITAB modeled constraint subset with capacity-tightening
+  induction beta=0.9, five methods, two-level diagnosis, frozen resource
+  policy. RQ1, RQ2, RQ3.
+
+seed: 0
+workers: 2
+overlap_encoding: hybrid
+
+instances:
+  - label: agh-fal17
+    source: benchmark
+    path: data/itc2019/agh-fal17.xml
+    induction:
+      method: capacity_tighten
+      parameter: 0.9
+      seed: 0
+  - label: agh-fis-spr17
+    source: benchmark
+    path: data/itc2019/agh-fis-spr17.xml
+    induction:
+      method: capacity_tighten
+      parameter: 0.9
+      seed: 0
+  - label: agh-ggis-spr17
+    source: benchmark
+    path: data/itc2019/agh-ggis-spr17.xml
+    induction:
+      method: capacity_tighten
+      parameter: 0.9
+      seed: 0
+  - label: agh-ggos-spr17
+    source: benchmark
+    path: data/itc2019/agh-ggos-spr17.xml
+    induction:
+      method: capacity_tighten
+      parameter: 0.9
+      seed: 0
+  - label: agh-h-spr17
+    source: benchmark
+    path: data/itc2019/agh-h-spr17.xml
+    induction:
+      method: capacity_tighten
+      parameter: 0.9
+      seed: 0
+  - label: bet-fal17
+    source: benchmark
+    path: data/itc2019/bet-fal17.xml
+    induction:
+      method: capacity_tighten
+      parameter: 0.9
+      seed: 0
+  - label: bet-spr18
+    source: benchmark
+    path: data/itc2019/bet-spr18.xml
+    induction:
+      method: capacity_tighten
+      parameter: 0.9
+      seed: 0
+  - label: mary-fal18
+    source: benchmark
+    path: data/itc2019/mary-fal18.xml
+    induction:
+      method: capacity_tighten
+      parameter: 0.9
+      seed: 0
+  - label: mary-spr17
+    source: benchmark
+    path: data/itc2019/mary-spr17.xml
+    induction:
+      method: capacity_tighten
+      parameter: 0.9
+      seed: 0
+  - label: muni-fi-fal17
+    source: benchmark
+    path: data/itc2019/muni-fi-fal17.xml
+    induction:
+      method: capacity_tighten
+      parameter: 0.9
+      seed: 0
+  - label: muni-fi-spr16
+    source: benchmark
+    path: data/itc2019/muni-fi-spr16.xml
+    induction:
+      method: capacity_tighten
+      parameter: 0.9
+      seed: 0
+  - label: muni-fi-spr17
+    source: benchmark
+    path: data/itc2019/muni-fi-spr17.xml
+    induction:
+      method: capacity_tighten
+      parameter: 0.9
+      seed: 0
+  - label: muni-fsps-spr17
+    source: benchmark
+    path: data/itc2019/muni-fsps-spr17.xml
+    induction:
+      method: capacity_tighten
+      parameter: 0.9
+      seed: 0
+  - label: muni-fsps-spr17c
+    source: benchmark
+    path: data/itc2019/muni-fsps-spr17c.xml
+    induction:
+      method: capacity_tighten
+      parameter: 0.9
+      seed: 0
+  - label: muni-fspsx-fal17
+    source: benchmark
+    path: data/itc2019/muni-fspsx-fal17.xml
+    induction:
+      method: capacity_tighten
+      parameter: 0.9
+      seed: 0
+  - label: muni-pdf-spr16
+    source: benchmark
+    path: data/itc2019/muni-pdf-spr16.xml
+    induction:
+      method: capacity_tighten
+      parameter: 0.9
+      seed: 0
+  - label: muni-pdf-spr16c
+    source: benchmark
+    path: data/itc2019/muni-pdf-spr16c.xml
+    induction:
+      method: capacity_tighten
+      parameter: 0.9
+      seed: 0
+  - label: muni-pdfx-fal17
+    source: benchmark
+    path: data/itc2019/muni-pdfx-fal17.xml
+    induction:
+      method: capacity_tighten
+      parameter: 0.9
+      seed: 0
+  - label: nbi-spr18
+    source: benchmark
+    path: data/itc2019/nbi-spr18.xml
+    induction:
+      method: capacity_tighten
+      parameter: 0.9
+      seed: 0
+  - label: pu-c8-spr07
+    source: benchmark
+    path: data/itc2019/pu-c8-spr07.xml
+    induction:
+      method: capacity_tighten
+      parameter: 0.9
+      seed: 0
+  - label: pu-cs-fal07
+    source: benchmark
+    path: data/itc2019/pu-cs-fal07.xml
+    induction:
+      method: capacity_tighten
+      parameter: 0.9
+      seed: 0
+  - label: pu-d5-spr17
+    source: benchmark
+    path: data/itc2019/pu-d5-spr17.xml
+    induction:
+      method: capacity_tighten
+      parameter: 0.9
+      seed: 0
+  - label: pu-d9-fal19
+    source: benchmark
+    path: data/itc2019/pu-d9-fal19.xml
+    induction:
+      method: capacity_tighten
+      parameter: 0.9
+      seed: 0
+  - label: pu-llr-spr07
+    source: benchmark
+    path: data/itc2019/pu-llr-spr07.xml
+    induction:
+      method: capacity_tighten
+      parameter: 0.9
+      seed: 0
+  - label: pu-llr-spr17
+    source: benchmark
+    path: data/itc2019/pu-llr-spr17.xml
+    induction:
+      method: capacity_tighten
+      parameter: 0.9
+      seed: 0
+  - label: pu-proj-fal19
+    source: benchmark
+    path: data/itc2019/pu-proj-fal19.xml
+    induction:
+      method: capacity_tighten
+      parameter: 0.9
+      seed: 0
+  - label: wbg-fal10
+    source: benchmark
+    path: data/itc2019/wbg-fal10.xml
+    induction:
+      method: capacity_tighten
+      parameter: 0.9
+      seed: 0
+  - label: yach-fal17
+    source: benchmark
+    path: data/itc2019/yach-fal17.xml
+    induction:
+      method: capacity_tighten
+      parameter: 0.9
+      seed: 0
+
+methods:
+  - b1_weighted_elastic
+  - b2_solver_default
+  - b3_min_cardinality_mcs
+  - b4_two_stage
+  - proposed_mcs_owa
+
+granularities: [two_level]
+lambdas: [0.0, 0.25, 0.5, 0.75, 1.0]
+diagnosis_method: deletion
+owa_scheme: decreasing
+
+budgets:
+  solve_time_limit_seconds: 60
+  call_time_limit_seconds: 30
+  construction_time_limit_seconds: 600
+  diagnosis_budget_seconds: 900
+  repair_budget_seconds: 600
+  max_candidates: 5
+  duplicate_patience: 3
+
+repeats: 1

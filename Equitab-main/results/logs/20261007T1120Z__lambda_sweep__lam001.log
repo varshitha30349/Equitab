@@ -1,0 +1,58 @@
+[11:20:17] experiment lam001 config='lambda_sweep'
+[11:20:17] commit=67e2fc45c4110cf438bb7d692640d5f8b6333bed dirty=True
+[11:20:17] environment={"cpu_count": 2, "machine": "x86_64", "ortools_version": "9.15.6755", "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35", "processor": "x86_64", "python_version": "3.10.12"}
+[11:20:17] WARNING working tree has uncommitted changes: this result cannot be reproduced from the recorded commit alone
+[11:20:17] 5 cells planned; running slice [0:1] in this invocation and appending to the same results file
+[11:20:17] cell 1/5 syn_c5_s40/proposed_mcs_owa/two_level/lambda=0.0/rep=0
+[11:20:17]   provisioned syn_c5_s40: {"classes": 10, "conflict_pairs": 45, "courses": 5, "distributions": 0, "rooms": 3, "student_class_vars": 160, "students": 40} induction=capacity tightening at beta=0.550
+[11:20:17]   baseline feasibility probe: INFEASIBLE in 0.00s
+[11:22:02]   -> status=completed cardinality=2 efficiency=3.0 owa=0.25243902439024385 truncated=True wall=104.68s
+[11:22:02] done: 1 records in 104.7s -> results/raw/20261007T1120Z__lambda_sweep__lam001.jsonl
+[11:22:21] experiment lam001 config='lambda_sweep'
+[11:22:21] commit=67e2fc45c4110cf438bb7d692640d5f8b6333bed dirty=True
+[11:22:21] environment={"cpu_count": 2, "machine": "x86_64", "ortools_version": "9.15.6755", "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35", "processor": "x86_64", "python_version": "3.10.12"}
+[11:22:21] WARNING working tree has uncommitted changes: this result cannot be reproduced from the recorded commit alone
+[11:22:21] 5 cells planned; running slice [1:2] in this invocation and appending to the same results file
+[11:22:21] cell 2/5 syn_c5_s40/proposed_mcs_owa/two_level/lambda=0.25/rep=0
+[11:22:21]   provisioned syn_c5_s40: {"classes": 10, "conflict_pairs": 45, "courses": 5, "distributions": 0, "rooms": 3, "student_class_vars": 160, "students": 40} induction=capacity tightening at beta=0.550
+[11:22:21]   baseline feasibility probe: INFEASIBLE in 0.00s
+[11:24:03]   -> status=completed cardinality=3 efficiency=3.0 owa=0.1426829268292683 truncated=True wall=102.35s
+[11:24:03] done: 1 records in 102.4s -> results/raw/20261007T1120Z__lambda_sweep__lam001.jsonl
+[11:24:13] experiment lam001 config='lambda_sweep'
+[11:24:13] commit=67e2fc45c4110cf438bb7d692640d5f8b6333bed dirty=True
+[11:24:13] environment={"cpu_count": 2, "machine": "x86_64", "ortools_version": "9.15.6755", "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35", "processor": "x86_64", "python_version": "3.10.12"}
+[11:24:13] WARNING working tree has uncommitted changes: this result cannot be reproduced from the recorded commit alone
+[11:24:13] 5 cells planned; running slice [2:3] in this invocation and appending to the same results file
+[11:24:13] cell 3/5 syn_c5_s40/proposed_mcs_owa/two_level/lambda=0.5/rep=0
+[11:24:13]   provisioned syn_c5_s40: {"classes": 10, "conflict_pairs": 45, "courses": 5, "distributions": 0, "rooms": 3, "student_class_vars": 160, "students": 40} induction=capacity tightening at beta=0.550
+[11:24:13]   baseline feasibility probe: INFEASIBLE in 0.00s
+[11:26:19] experiment lam001 config='lambda_sweep'
+[11:26:19] commit=67e2fc45c4110cf438bb7d692640d5f8b6333bed dirty=True
+[11:26:19] environment={"cpu_count": 2, "machine": "x86_64", "ortools_version": "9.15.6755", "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35", "processor": "x86_64", "python_version": "3.10.12"}
+[11:26:19] WARNING working tree has uncommitted changes: this result cannot be reproduced from the recorded commit alone
+[11:26:19] 5 cells planned; running slice [2:3] in this invocation and appending to the same results file
+[11:26:19] cell 3/5 syn_c5_s40/proposed_mcs_owa/two_level/lambda=0.5/rep=0
+[11:26:19]   provisioned syn_c5_s40: {"classes": 10, "conflict_pairs": 45, "courses": 5, "distributions": 0, "rooms": 3, "student_class_vars": 160, "students": 40} induction=capacity tightening at beta=0.550
+[11:26:19]   baseline feasibility probe: INFEASIBLE in 0.00s
+[11:28:16]   -> status=completed cardinality=3 efficiency=3.0 owa=0.1426829268292683 truncated=True wall=117.10s
+[11:28:16] done: 1 records in 117.1s -> results/raw/20261007T1120Z__lambda_sweep__lam001.jsonl
+[11:28:23] experiment lam001 config='lambda_sweep'
+[11:28:23] commit=67e2fc45c4110cf438bb7d692640d5f8b6333bed dirty=True
+[11:28:23] environment={"cpu_count": 2, "machine": "x86_64", "ortools_version": "9.15.6755", "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35", "processor": "x86_64", "python_version": "3.10.12"}
+[11:28:23] WARNING working tree has uncommitted changes: this result cannot be reproduced from the recorded commit alone
+[11:28:23] 5 cells planned; running slice [3:4] in this invocation and appending to the same results file
+[11:28:23] cell 4/5 syn_c5_s40/proposed_mcs_owa/two_level/lambda=0.75/rep=0
+[11:28:23]   provisioned syn_c5_s40: {"classes": 10, "conflict_pairs": 45, "courses": 5, "distributions": 0, "rooms": 3, "student_class_vars": 160, "students": 40} induction=capacity tightening at beta=0.550
+[11:28:23]   baseline feasibility probe: INFEASIBLE in 0.00s
+[11:30:32]   -> status=completed cardinality=3 efficiency=3.0 owa=0.1426829268292683 truncated=True wall=129.46s
+[11:30:32] done: 1 records in 129.5s -> results/raw/20261007T1120Z__lambda_sweep__lam001.jsonl
+[11:30:45] experiment lam001 config='lambda_sweep'
+[11:30:45] commit=67e2fc45c4110cf438bb7d692640d5f8b6333bed dirty=True
+[11:30:45] environment={"cpu_count": 2, "machine": "x86_64", "ortools_version": "9.15.6755", "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35", "processor": "x86_64", "python_version": "3.10.12"}
+[11:30:45] WARNING working tree has uncommitted changes: this result cannot be reproduced from the recorded commit alone
+[11:30:45] 5 cells planned; running slice [4:5] in this invocation and appending to the same results file
+[11:30:45] cell 5/5 syn_c5_s40/proposed_mcs_owa/two_level/lambda=1.0/rep=0
+[11:30:45]   provisioned syn_c5_s40: {"classes": 10, "conflict_pairs": 45, "courses": 5, "distributions": 0, "rooms": 3, "student_class_vars": 160, "students": 40} induction=capacity tightening at beta=0.550
+[11:30:45]   baseline feasibility probe: INFEASIBLE in 0.00s
+[11:32:47]   -> status=completed cardinality=3 efficiency=3.0 owa=0.1426829268292683 truncated=True wall=122.35s
+[11:32:47] done: 1 records in 122.4s -> results/raw/20261007T1120Z__lambda_sweep__lam001.jsonl

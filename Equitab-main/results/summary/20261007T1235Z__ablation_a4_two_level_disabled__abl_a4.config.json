@@ -1,0 +1,75 @@
+{
+  "commit": "67e2fc45c4110cf438bb7d692640d5f8b6333bed",
+  "config": {
+    "ablation": "a4_two_level_disabled",
+    "attribution_constants": {
+      "theta_availability": 1.0,
+      "theta_demand": 1.0,
+      "theta_limit": 1.0,
+      "theta_room_capacity": 1.0
+    },
+    "budgets": {
+      "call_time_limit_seconds": 20,
+      "diagnosis_budget_seconds": 240,
+      "duplicate_patience": 12,
+      "max_candidates": 6,
+      "repair_budget_seconds": 240,
+      "solve_time_limit_seconds": 30
+    },
+    "custom_weights": null,
+    "description": "A4 removes the two-level scheme. The same instance is diagnosed at a single granularity, course and student, so the cost of each extreme is visible beside the two-level result in scale_study. A student-granularity timeout here is the expected negative result and is retained.\n",
+    "diagnosis_method": "deletion",
+    "elastic_weights": {
+      "availability": 50.0,
+      "class_limit": 100.0,
+      "course_demand": 1000.0,
+      "room_capacity": 200.0
+    },
+    "granularities": [
+      "course",
+      "student"
+    ],
+    "instances": [
+      {
+        "generator": {
+          "class_limit": 18,
+          "courses_per_student": 2,
+          "n_courses": 5,
+          "n_periods": 3,
+          "n_rooms": 3,
+          "n_students": 40,
+          "room_capacity": 18,
+          "sections_per_course": 2,
+          "seed": 11
+        },
+        "induction_method": "capacity_tighten",
+        "induction_parameter": 0.55,
+        "induction_seed": 0,
+        "label": "syn_c5_s40",
+        "path": null,
+        "source": "synthetic"
+      }
+    ],
+    "lambdas": [
+      0.5
+    ],
+    "methods": [
+      "proposed_mcs_owa"
+    ],
+    "name": "ablation_a4_two_level_disabled",
+    "owa_scheme": "decreasing",
+    "repeats": 1,
+    "seed": 0,
+    "workers": 2
+  },
+  "environment": {
+    "cpu_count": 2,
+    "machine": "x86_64",
+    "ortools_version": "9.15.6755",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "processor": "x86_64",
+    "python_version": "3.10.12"
+  },
+  "experiment_id": "abl_a4",
+  "working_tree_dirty": true
+}

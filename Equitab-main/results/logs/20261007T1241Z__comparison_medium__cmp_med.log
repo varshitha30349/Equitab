@@ -1,0 +1,18 @@
+[12:40:39] experiment cmp_med config='comparison_medium'
+[12:40:39] commit=67e2fc45c4110cf438bb7d692640d5f8b6333bed dirty=True
+[12:40:39] environment={"cpu_count": 2, "machine": "x86_64", "ortools_version": "9.15.6755", "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35", "processor": "x86_64", "python_version": "3.10.12"}
+[12:40:39] WARNING working tree has uncommitted changes: this result cannot be reproduced from the recorded commit alone
+[12:40:39] 5 cells planned
+[12:40:39] cell 1/5 syn_c5_s40/b1_weighted_elastic/course/lambda=None/rep=0
+[12:40:39]   provisioned syn_c5_s40: {"classes": 10, "conflict_pairs": 45, "courses": 5, "distributions": 0, "rooms": 3, "student_class_vars": 160, "students": 40} induction=capacity tightening at beta=0.550
+[12:40:39]   baseline feasibility probe: INFEASIBLE in 0.00s
+[12:40:39]   -> status=completed cardinality=2 efficiency=3.0 owa=0.6914634146341464 truncated=False wall=0.28s
+[12:40:39] cell 2/5 syn_c5_s40/b2_solver_default/course/lambda=None/rep=0
+[12:40:39]   -> status=completed cardinality=20 efficiency=3.0 owa=1.5384921642202853 truncated=False wall=0.02s
+[12:40:39] cell 3/5 syn_c5_s40/b3_min_cardinality_mcs/course/lambda=None/rep=0
+[12:40:40]   -> status=completed cardinality=1 efficiency=3.0 owa=0.7682926829268294 truncated=True wall=0.68s
+[12:40:40] cell 4/5 syn_c5_s40/b4_two_stage/course/lambda=None/rep=0
+[12:40:40]   -> status=completed cardinality=1 efficiency=3.0 owa=0.7682926829268294 truncated=True wall=0.39s
+[12:40:40] cell 5/5 syn_c5_s40/proposed_mcs_owa/course/lambda=0.5/rep=0
+[12:40:41]   -> status=completed cardinality=1 efficiency=3.0 owa=0.7682926829268294 truncated=True wall=0.75s
+[12:40:41] done: 5 records in 2.2s -> results/raw/20261007T1241Z__comparison_medium__cmp_med.jsonl

@@ -1,0 +1,53 @@
+# TEMPLATE -- NOT A RUNNABLE CONFIGURATION, AND NOT A RESULT.
+#
+# This file does not run and carries no measurement. To use it:
+#
+#   1. obtain the ITC-2019 instance files from the competition site
+#   2. place them under data/itc2019/
+#   3. copy this file to benchmark_itc2019.yaml and correct the paths
+#   4. run `python -m experiments.cli validate --config <that file>`
+#
+# experiments/instances.py REFUSES a benchmark instance when the file is
+# missing, and refuses it again when validate_parse reports any schema
+# problem. Both refusals are deliberate: a half-parsed benchmark file produces
+# numbers indistinguishable from real benchmark results.
+#
+# Until a real file parses cleanly, no ITC-2019 result exists in this
+# repository, and no synthetic instance may be labelled as one.
+
+name: benchmark_itc2019
+description: >
+  The five methods on ITC-2019 instances. Requires the actual benchmark files.
+
+seed: 0
+workers: 2
+
+instances:
+  - label: REPLACE_WITH_INSTANCE_NAME
+    source: benchmark
+    path: data/itc2019/REPLACE_ME.xml
+    induction:
+      method: capacity_tighten
+      parameter: 0.9
+      seed: 0
+
+methods:
+  - b1_weighted_elastic
+  - b2_solver_default
+  - b3_min_cardinality_mcs
+  - b4_two_stage
+  - proposed_mcs_owa
+
+granularities: [two_level]
+lambdas: [0.0, 0.25, 0.5, 0.75, 1.0]
+diagnosis_method: deletion
+owa_scheme: decreasing
+
+budgets:
+  solve_time_limit_seconds: 600
+  call_time_limit_seconds: 120
+  diagnosis_budget_seconds: 3600
+  repair_budget_seconds: 3600
+  max_candidates: 10
+
+repeats: 1

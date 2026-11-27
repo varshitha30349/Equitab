@@ -1,0 +1,10 @@
+[12:30:48] experiment abl_a1 config='ablation_a1_lambda_zero'
+[12:30:48] commit=67e2fc45c4110cf438bb7d692640d5f8b6333bed dirty=True
+[12:30:48] environment={"cpu_count": 2, "machine": "x86_64", "ortools_version": "9.15.6755", "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35", "processor": "x86_64", "python_version": "3.10.12"}
+[12:30:48] WARNING working tree has uncommitted changes: this result cannot be reproduced from the recorded commit alone
+[12:30:48] 1 cells planned
+[12:30:48] cell 1/1 syn_c5_s40/proposed_mcs_owa/two_level/lambda=0.0/rep=0
+[12:30:48]   provisioned syn_c5_s40: {"classes": 10, "conflict_pairs": 45, "courses": 5, "distributions": 0, "rooms": 3, "student_class_vars": 160, "students": 40} induction=capacity tightening at beta=0.550
+[12:30:48]   baseline feasibility probe: INFEASIBLE in 0.00s
+[12:32:51]   -> status=completed cardinality=2 efficiency=3.0 owa=0.25243902439024385 truncated=True wall=123.29s
+[12:32:51] done: 1 records in 123.3s -> results/raw/20261007T1230Z__ablation_a1_lambda_zero__abl_a1.jsonl

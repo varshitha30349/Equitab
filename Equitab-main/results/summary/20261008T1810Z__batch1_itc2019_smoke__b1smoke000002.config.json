@@ -1,0 +1,95 @@
+{
+  "commit": "4473d5f25c999615d7a2b9dfbdc5dcc4b238050a",
+  "config": {
+    "ablation": "none",
+    "attribution_constants": {
+      "theta_availability": 1.0,
+      "theta_demand": 1.0,
+      "theta_limit": 1.0,
+      "theta_room_capacity": 1.0
+    },
+    "budgets": {
+      "call_time_limit_seconds": 30,
+      "construction_time_limit_seconds": 600,
+      "diagnosis_budget_seconds": 900,
+      "duplicate_patience": 3,
+      "max_candidates": 5,
+      "memory_limit_mb": null,
+      "repair_budget_seconds": 600,
+      "solve_time_limit_seconds": 60
+    },
+    "custom_weights": null,
+    "description": "Phase 4B Batch 1 smoke gate: the three smallest student-bearing official ITC-2019 instances, five methods, course-level diagnosis, frozen protocol limits, no induction.\n",
+    "diagnosis_method": "deletion",
+    "elastic_weights": {
+      "availability": 50.0,
+      "class_limit": 100.0,
+      "course_demand": 1000.0,
+      "room_capacity": 200.0
+    },
+    "granularities": [
+      "course"
+    ],
+    "instances": [
+      {
+        "generator": null,
+        "induction_method": "none",
+        "induction_parameter": null,
+        "induction_seed": 0,
+        "label": "wbg-fal10",
+        "path": "data/itc2019/wbg-fal10.xml",
+        "source": "benchmark"
+      },
+      {
+        "generator": null,
+        "induction_method": "none",
+        "induction_parameter": null,
+        "induction_seed": 0,
+        "label": "pu-cs-fal07",
+        "path": "data/itc2019/pu-cs-fal07.xml",
+        "source": "benchmark"
+      },
+      {
+        "generator": null,
+        "induction_method": "none",
+        "induction_parameter": null,
+        "induction_seed": 0,
+        "label": "muni-fsps-spr17c",
+        "path": "data/itc2019/muni-fsps-spr17c.xml",
+        "source": "benchmark"
+      }
+    ],
+    "lambdas": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "methods": [
+      "b1_weighted_elastic",
+      "b2_solver_default",
+      "b3_min_cardinality_mcs",
+      "b4_two_stage",
+      "proposed_mcs_owa"
+    ],
+    "name": "batch1_itc2019_smoke",
+    "overlap_encoding": "hybrid",
+    "owa_scheme": "decreasing",
+    "repeats": 1,
+    "seed": 0,
+    "workers": 2
+  },
+  "environment": {
+    "cpu_count": 2,
+    "machine": "x86_64",
+    "ortools_version": "9.15.6755",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "processor": "x86_64",
+    "python_version": "3.10.12",
+    "pythonhashseed": "0",
+    "total_memory_mb": 3915
+  },
+  "experiment_id": "b1smoke000002",
+  "working_tree_dirty": true
+}

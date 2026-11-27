@@ -1,0 +1,96 @@
+[11:35:21] experiment scq002 config='scale_study_quick'
+[11:35:21] commit=67e2fc45c4110cf438bb7d692640d5f8b6333bed dirty=True
+[11:35:21] environment={"cpu_count": 2, "machine": "x86_64", "ortools_version": "9.15.6755", "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35", "processor": "x86_64", "python_version": "3.10.12"}
+[11:35:21] WARNING working tree has uncommitted changes: this result cannot be reproduced from the recorded commit alone
+[11:35:21] 12 cells planned; running slice [0:6] in this invocation and appending to the same results file
+[11:35:21] cell 1/12 s20/proposed_mcs_owa/course/lambda=0.5/rep=0
+[11:35:21]   provisioned s20: {"classes": 8, "conflict_pairs": 28, "courses": 4, "distributions": 0, "rooms": 3, "student_class_vars": 80, "students": 20} induction=capacity tightening at beta=0.450
+[11:35:21]   baseline feasibility probe: INFEASIBLE in 0.00s
+[11:35:21]   -> status=completed cardinality=2 efficiency=9.0 owa=1.4714285714285715 truncated=True wall=0.59s
+[11:35:21] cell 2/12 s20/proposed_mcs_owa/student/lambda=0.5/rep=0
+[11:35:27]   -> status=completed cardinality=3 efficiency=9.0 owa=0.27142857142857146 truncated=True wall=5.14s
+[11:35:27] cell 3/12 s20/proposed_mcs_owa/two_level/lambda=0.5/rep=0
+[11:35:27]   -> status=completed cardinality=2 efficiency=9.0 owa=0.8666666666666667 truncated=True wall=0.44s
+[11:35:27] cell 4/12 s40/proposed_mcs_owa/course/lambda=0.5/rep=0
+[11:35:27]   provisioned s40: {"classes": 10, "conflict_pairs": 45, "courses": 5, "distributions": 0, "rooms": 3, "student_class_vars": 160, "students": 40} induction=capacity tightening at beta=0.450
+[11:35:27]   baseline feasibility probe: INFEASIBLE in 0.00s
+[11:35:29]   -> status=completed cardinality=4 efficiency=9.0 owa=1.9329268292682933 truncated=True wall=1.76s
+[11:35:29] cell 5/12 s40/proposed_mcs_owa/student/lambda=0.5/rep=0
+[11:36:30]   -> status=infeasible_unrepaired cardinality=None efficiency=None owa=None truncated=True wall=61.26s
+[11:36:30] cell 6/12 s40/proposed_mcs_owa/two_level/lambda=0.5/rep=0
+[11:36:32]   -> status=completed cardinality=4 efficiency=9.0 owa=1.6024390243902442 truncated=True wall=1.60s
+[11:36:32] done: 6 records in 70.8s -> results/raw/20261007T1145Z__scale_study_quick__scq002.jsonl
+[11:36:41] experiment scq002 config='scale_study_quick'
+[11:36:41] commit=67e2fc45c4110cf438bb7d692640d5f8b6333bed dirty=True
+[11:36:41] environment={"cpu_count": 2, "machine": "x86_64", "ortools_version": "9.15.6755", "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35", "processor": "x86_64", "python_version": "3.10.12"}
+[11:36:41] WARNING working tree has uncommitted changes: this result cannot be reproduced from the recorded commit alone
+[11:36:41] 12 cells planned; running slice [6:9] in this invocation and appending to the same results file
+[11:36:41] cell 7/12 s100/proposed_mcs_owa/course/lambda=0.5/rep=0
+[11:36:41]   provisioned s100: {"classes": 18, "conflict_pairs": 153, "courses": 6, "distributions": 0, "rooms": 5, "student_class_vars": 900, "students": 100} induction=capacity tightening at beta=0.700
+[11:36:41]   baseline feasibility probe: INFEASIBLE in 0.05s
+[12:16:01] experiment scq002 config='scale_study_quick'
+[12:16:01] commit=67e2fc45c4110cf438bb7d692640d5f8b6333bed dirty=True
+[12:16:01] environment={"cpu_count": 2, "machine": "x86_64", "ortools_version": "9.15.6755", "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35", "processor": "x86_64", "python_version": "3.10.12"}
+[12:16:01] WARNING working tree has uncommitted changes: this result cannot be reproduced from the recorded commit alone
+[12:16:01] 12 cells planned; running slice [6:9] in this invocation and appending to the same results file
+[12:16:01] cell 7/12 s100/proposed_mcs_owa/course/lambda=0.5/rep=0
+[12:16:01]   provisioned s100: {"classes": 18, "conflict_pairs": 153, "courses": 6, "distributions": 0, "rooms": 5, "student_class_vars": 900, "students": 100} induction=capacity tightening at beta=0.700
+[12:16:01]   baseline feasibility probe: INFEASIBLE in 0.05s
+[12:16:31]   -> status=completed cardinality=2 efficiency=9.0 owa=1.4166336633663372 truncated=True wall=30.23s
+[12:16:31] cell 8/12 s100/proposed_mcs_owa/student/lambda=0.5/rep=0
+[12:17:53]   -> status=infeasible_unrepaired cardinality=None efficiency=None owa=None truncated=True wall=81.63s
+[12:17:53] cell 9/12 s100/proposed_mcs_owa/two_level/lambda=0.5/rep=0
+[12:19:17] experiment scq002 config='scale_study_quick'
+[12:19:17] commit=67e2fc45c4110cf438bb7d692640d5f8b6333bed dirty=True
+[12:19:17] environment={"cpu_count": 2, "machine": "x86_64", "ortools_version": "9.15.6755", "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35", "processor": "x86_64", "python_version": "3.10.12"}
+[12:19:17] WARNING working tree has uncommitted changes: this result cannot be reproduced from the recorded commit alone
+[12:19:17] 12 cells planned; running slice [6:8] in this invocation and appending to the same results file
+[12:19:17] cell 7/12 s100/proposed_mcs_owa/course/lambda=0.5/rep=0
+[12:19:17]   provisioned s100: {"classes": 18, "conflict_pairs": 153, "courses": 6, "distributions": 0, "rooms": 5, "student_class_vars": 900, "students": 100} induction=capacity tightening at beta=0.700
+[12:19:17]   baseline feasibility probe: INFEASIBLE in 0.05s
+[12:19:49]   -> status=completed cardinality=2 efficiency=9.0 owa=1.4166336633663372 truncated=True wall=32.71s
+[12:19:49] cell 8/12 s100/proposed_mcs_owa/student/lambda=0.5/rep=0
+[12:21:13]   -> status=infeasible_unrepaired cardinality=None efficiency=None owa=None truncated=True wall=83.63s
+[12:21:13] done: 2 records in 116.4s -> results/raw/20261007T1145Z__scale_study_quick__scq002.jsonl
+[12:21:20] experiment scq002 config='scale_study_quick'
+[12:21:20] commit=67e2fc45c4110cf438bb7d692640d5f8b6333bed dirty=True
+[12:21:20] environment={"cpu_count": 2, "machine": "x86_64", "ortools_version": "9.15.6755", "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35", "processor": "x86_64", "python_version": "3.10.12"}
+[12:21:20] WARNING working tree has uncommitted changes: this result cannot be reproduced from the recorded commit alone
+[12:21:20] 12 cells planned; running slice [8:10] in this invocation and appending to the same results file
+[12:21:20] cell 9/12 s100/proposed_mcs_owa/two_level/lambda=0.5/rep=0
+[12:21:20]   provisioned s100: {"classes": 18, "conflict_pairs": 153, "courses": 6, "distributions": 0, "rooms": 5, "student_class_vars": 900, "students": 100} induction=capacity tightening at beta=0.700
+[12:21:20]   baseline feasibility probe: INFEASIBLE in 0.06s
+[12:22:32]   -> status=infeasible_unrepaired cardinality=None efficiency=None owa=None truncated=True wall=72.09s
+[12:22:32] cell 10/12 s300/proposed_mcs_owa/course/lambda=0.5/rep=0
+[12:22:32]   provisioned s300: {"classes": 32, "conflict_pairs": 496, "courses": 8, "distributions": 0, "rooms": 8, "student_class_vars": 3600, "students": 300} induction=capacity tightening at beta=0.700
+[12:22:33]   baseline feasibility probe: INFEASIBLE in 0.34s
+[12:24:11] experiment scq002 config='scale_study_quick'
+[12:24:11] commit=67e2fc45c4110cf438bb7d692640d5f8b6333bed dirty=True
+[12:24:11] environment={"cpu_count": 2, "machine": "x86_64", "ortools_version": "9.15.6755", "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35", "processor": "x86_64", "python_version": "3.10.12"}
+[12:24:11] WARNING working tree has uncommitted changes: this result cannot be reproduced from the recorded commit alone
+[12:24:11] 12 cells planned; running slice [9:10] in this invocation and appending to the same results file
+[12:24:12] cell 10/12 s300/proposed_mcs_owa/course/lambda=0.5/rep=0
+[12:24:12]   provisioned s300: {"classes": 32, "conflict_pairs": 496, "courses": 8, "distributions": 0, "rooms": 8, "student_class_vars": 3600, "students": 300} induction=capacity tightening at beta=0.700
+[12:24:12]   baseline feasibility probe: INFEASIBLE in 0.29s
+[12:26:43]   -> status=infeasible_unrepaired cardinality=None efficiency=None owa=None truncated=True wall=151.91s
+[12:26:44] done: 1 records in 152.0s -> results/raw/20261007T1145Z__scale_study_quick__scq002.jsonl
+[12:26:51] experiment scq002 config='scale_study_quick'
+[12:26:51] commit=67e2fc45c4110cf438bb7d692640d5f8b6333bed dirty=True
+[12:26:51] environment={"cpu_count": 2, "machine": "x86_64", "ortools_version": "9.15.6755", "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35", "processor": "x86_64", "python_version": "3.10.12"}
+[12:26:51] WARNING working tree has uncommitted changes: this result cannot be reproduced from the recorded commit alone
+[12:26:51] 12 cells planned; running slice [10:11] in this invocation and appending to the same results file
+[12:26:51] cell 11/12 s300/proposed_mcs_owa/student/lambda=0.5/rep=0
+[12:26:51]   provisioned s300: {"classes": 32, "conflict_pairs": 496, "courses": 8, "distributions": 0, "rooms": 8, "student_class_vars": 3600, "students": 300} induction=capacity tightening at beta=0.700
+[12:26:52]   baseline feasibility probe: INFEASIBLE in 0.28s
+[12:28:32]   -> status=timeout cardinality=None efficiency=None owa=None truncated=True wall=100.96s
+[12:28:32] done: 1 records in 101.0s -> results/raw/20261007T1145Z__scale_study_quick__scq002.jsonl
+[12:28:47] experiment scq002 config='scale_study_quick'
+[12:28:47] commit=67e2fc45c4110cf438bb7d692640d5f8b6333bed dirty=True
+[12:28:47] environment={"cpu_count": 2, "machine": "x86_64", "ortools_version": "9.15.6755", "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35", "processor": "x86_64", "python_version": "3.10.12"}
+[12:28:47] WARNING working tree has uncommitted changes: this result cannot be reproduced from the recorded commit alone
+[12:28:47] 12 cells planned; running slice [11:12] in this invocation and appending to the same results file
+[12:28:47] cell 12/12 s300/proposed_mcs_owa/two_level/lambda=0.5/rep=0
+[12:28:47]   provisioned s300: {"classes": 32, "conflict_pairs": 496, "courses": 8, "distributions": 0, "rooms": 8, "student_class_vars": 3600, "students": 300} induction=capacity tightening at beta=0.700
+[12:28:48]   baseline feasibility probe: INFEASIBLE in 0.47s
+[12:30:29]   -> status=timeout cardinality=None efficiency=None owa=None truncated=True wall=102.05s
+[12:30:29] done: 1 records in 102.2s -> results/raw/20261007T1145Z__scale_study_quick__scq002.jsonl

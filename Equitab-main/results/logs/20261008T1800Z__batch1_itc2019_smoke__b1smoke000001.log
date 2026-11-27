@@ -1,0 +1,10 @@
+[17:46:40] experiment b1smoke000001 config='batch1_itc2019_smoke'
+[17:46:40] commit=4b5bff3979c24560ed4faafce823c40da9fff412 dirty=True
+[17:46:40] environment={"cpu_count": 2, "machine": "x86_64", "ortools_version": "9.15.6755", "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35", "processor": "x86_64", "python_version": "3.10.12", "pythonhashseed": "0", "total_memory_mb": 3915}
+[17:46:40] WARNING working tree has uncommitted changes: this result cannot be reproduced from the recorded commit alone
+[17:46:40] 27 cells planned; running slice [0:2] in this invocation and appending to the same results file
+[17:46:40] cell 1/27 wbg-fal10/b1_weighted_elastic/course/lambda=None/rep=0
+[17:46:40]   provisioned wbg-fal10: {"classes": 150, "conflict_pairs": 9289, "courses": 21, "distributions": 82, "rooms": 7, "student_class_vars": 1224, "students": 19} induction=None
+[17:47:42]   baseline feasibility probe: FEASIBLE in 60.55s
+[17:49:06]   -> status=feasible_no_repair_needed cardinality=0 efficiency=22.0 owa=0.0 truncated=False wall=145.79s
+[17:49:06] cell 2/27 wbg-fal10/b2_solver_default/course/lambda=None/rep=0

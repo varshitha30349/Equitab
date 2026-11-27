@@ -1,0 +1,2556 @@
+{
+  "caveats": [
+    "No record in this summary came from an ITC-2019 benchmark file. Nothing here is a benchmark result.",
+    "12 of 12 records were truncated by a time or candidate budget. Their cardinalities are observed minima, not minima.",
+    "Correction-set enumeration was not exhaustive for at least one record, so the candidate sets are subsets of the minimal correction sets.",
+    "2 record(s) timed out. These are retained: a timeout is a result about the method at that scale.",
+    "4 record(s) remained infeasible with no repair found. These are retained for the same reason."
+  ],
+  "comparison": [
+    {
+      "affected_students": {
+        "max": 82,
+        "mean": 32.333333333333336,
+        "median": 28.0,
+        "min": 3,
+        "n_measured": 6
+      },
+      "any_non_exhaustive": true,
+      "any_truncated": true,
+      "benchmark": false,
+      "combined_value": {
+        "max": 5.466463414634147,
+        "mean": 5.130126943879057,
+        "median": 5.222015558698727,
+        "min": 4.635714285714286,
+        "n_measured": 6
+      },
+      "diagnosis_seconds": {
+        "max": 101.28040075302124,
+        "mean": 27.310999751091003,
+        "median": 1.457802414894104,
+        "min": 0.052330970764160156,
+        "n_measured": 12
+      },
+      "diagnosis_solver_calls": {
+        "max": 337,
+        "mean": 109.83333333333333,
+        "median": 70.5,
+        "min": 21,
+        "n_measured": 12
+      },
+      "efficiency_value": {
+        "max": 9.0,
+        "mean": 9.0,
+        "median": 9.0,
+        "min": 9.0,
+        "n_measured": 6
+      },
+      "gini": {
+        "max": 0.8499999999999999,
+        "mean": 0.35118376658231726,
+        "median": 0.30414653784219003,
+        "min": 0.1071428571428572,
+        "n_measured": 6
+      },
+      "label": "EQUITAB MCS + OWA",
+      "level_1_mus_size": {
+        "max": 55,
+        "mean": 9.75,
+        "median": 4.0,
+        "min": 0,
+        "n_measured": 12
+      },
+      "level_1_seconds": {
+        "max": 100.46318578720093,
+        "mean": 22.30365816752116,
+        "median": 1.457753300666809,
+        "min": 0.05228400230407715,
+        "n_measured": 12
+      },
+      "level_2_mus_size": {
+        "max": 55,
+        "mean": 21.75,
+        "median": 16.0,
+        "min": 0,
+        "n_measured": 4
+      },
+      "level_2_seconds": {
+        "max": 50.70656132698059,
+        "mean": 15.021165430545807,
+        "median": 4.62736701965332,
+        "min": 0.1233663558959961,
+        "n_measured": 4
+      },
+      "mean_incidence": {
+        "max": 1.75,
+        "mean": 1.0216666666666667,
+        "median": 1.115,
+        "min": 0.15,
+        "n_measured": 6
+      },
+      "method": "proposed_mcs_owa",
+      "minimality": {
+        "unknown": 6,
+        "verified_minimal": 6,
+        "verified_not_minimal": 0
+      },
+      "n_candidates": {
+        "max": 3,
+        "mean": 1.2,
+        "median": 1.0,
+        "min": 0,
+        "n_measured": 10
+      },
+      "n_records": 12,
+      "owa_value": {
+        "max": 1.9329268292682933,
+        "mean": 1.260253887758114,
+        "median": 1.4440311173974543,
+        "min": 0.27142857142857146,
+        "n_measured": 6
+      },
+      "poer_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "repair_seconds": {
+        "max": 64.70988488197327,
+        "mean": 28.42027370929718,
+        "median": 17.410714387893677,
+        "min": 0.23410272598266602,
+        "n_measured": 10
+      },
+      "repair_solver_calls": {
+        "max": 3053,
+        "mean": 682.8,
+        "median": 404.5,
+        "min": 65,
+        "n_measured": 10
+      },
+      "selected_cardinality": {
+        "max": 4,
+        "mean": 2.8333333333333335,
+        "median": 2.5,
+        "min": 2,
+        "n_measured": 6
+      },
+      "statuses": {
+        "completed": 6,
+        "infeasible_unrepaired": 4,
+        "timeout": 2
+      },
+      "total_incidence": {
+        "max": 108.0,
+        "mean": 45.166666666666664,
+        "median": 38.5,
+        "min": 3.0,
+        "n_measured": 6
+      },
+      "wall_seconds": {
+        "max": 151.9126808643341,
+        "mean": 51.17879597345988,
+        "median": 46.986602663993835,
+        "min": 0.4372546672821045,
+        "n_measured": 12
+      },
+      "worst_incidence": {
+        "max": 2.0,
+        "mean": 1.6666666666666667,
+        "median": 2.0,
+        "min": 1.0,
+        "n_measured": 6
+      }
+    }
+  ],
+  "instances": [
+    {
+      "fingerprint": "sha256:760b3e0bcbd00dcd00077a506bb175cb55a1d87547bd3694298a147c610bccba",
+      "generator_config": {
+        "class_limit": 12,
+        "courses_per_student": 2,
+        "n_courses": 4,
+        "n_days": 5,
+        "n_periods": 3,
+        "n_rooms": 3,
+        "n_students": 20,
+        "n_weeks": 1,
+        "name": "s20",
+        "room_capacity": 12,
+        "sections_per_course": 2,
+        "seed": 20,
+        "slot_length": 12,
+        "slots_per_day": 288,
+        "subparts_per_config": 1
+      },
+      "induction_method": "capacity_tighten",
+      "induction_parameter": 0.45,
+      "induction_seed": 0,
+      "instance_name": "s20",
+      "is_benchmark": false,
+      "n_classes": 8,
+      "n_conflict_pairs": 28,
+      "n_courses": 4,
+      "n_rooms": 3,
+      "n_students": 20,
+      "parse_warnings": null,
+      "source": "synthetic"
+    },
+    {
+      "fingerprint": "sha256:ca4b84a55568e43cad4b4635bfec3cc50ac74f580f2bb93ae481d4699f17e2c3",
+      "generator_config": {
+        "class_limit": 40,
+        "courses_per_student": 3,
+        "n_courses": 8,
+        "n_days": 5,
+        "n_periods": 5,
+        "n_rooms": 8,
+        "n_students": 300,
+        "n_weeks": 1,
+        "name": "s300",
+        "room_capacity": 40,
+        "sections_per_course": 4,
+        "seed": 300,
+        "slot_length": 12,
+        "slots_per_day": 288,
+        "subparts_per_config": 1
+      },
+      "induction_method": "capacity_tighten",
+      "induction_parameter": 0.7,
+      "induction_seed": 0,
+      "instance_name": "s300",
+      "is_benchmark": false,
+      "n_classes": 32,
+      "n_conflict_pairs": 496,
+      "n_courses": 8,
+      "n_rooms": 8,
+      "n_students": 300,
+      "parse_warnings": null,
+      "source": "synthetic"
+    },
+    {
+      "fingerprint": "sha256:e198b9720b66007c2c4b5d9e1b7761bc3bd3316088269824c45f25db4f2992ad",
+      "generator_config": {
+        "class_limit": 18,
+        "courses_per_student": 2,
+        "n_courses": 5,
+        "n_days": 5,
+        "n_periods": 3,
+        "n_rooms": 3,
+        "n_students": 40,
+        "n_weeks": 1,
+        "name": "s40",
+        "room_capacity": 18,
+        "sections_per_course": 2,
+        "seed": 40,
+        "slot_length": 12,
+        "slots_per_day": 288,
+        "subparts_per_config": 1
+      },
+      "induction_method": "capacity_tighten",
+      "induction_parameter": 0.45,
+      "induction_seed": 0,
+      "instance_name": "s40",
+      "is_benchmark": false,
+      "n_classes": 10,
+      "n_conflict_pairs": 45,
+      "n_courses": 5,
+      "n_rooms": 3,
+      "n_students": 40,
+      "parse_warnings": null,
+      "source": "synthetic"
+    },
+    {
+      "fingerprint": "sha256:e1bd30300bb435019037c1eac7a9a4bbfb0229f7f90a2558a9c14d4f2323bf27",
+      "generator_config": {
+        "class_limit": 25,
+        "courses_per_student": 3,
+        "n_courses": 6,
+        "n_days": 5,
+        "n_periods": 4,
+        "n_rooms": 5,
+        "n_students": 100,
+        "n_weeks": 1,
+        "name": "s100",
+        "room_capacity": 25,
+        "sections_per_course": 3,
+        "seed": 100,
+        "slot_length": 12,
+        "slots_per_day": 288,
+        "subparts_per_config": 1
+      },
+      "induction_method": "capacity_tighten",
+      "induction_parameter": 0.7,
+      "induction_seed": 0,
+      "instance_name": "s100",
+      "is_benchmark": false,
+      "n_classes": 18,
+      "n_conflict_pairs": 153,
+      "n_courses": 6,
+      "n_rooms": 5,
+      "n_students": 100,
+      "parse_warnings": null,
+      "source": "synthetic"
+    }
+  ],
+  "lambda_sweep": [
+    {
+      "affected_students": {
+        "max": 82,
+        "mean": 32.333333333333336,
+        "median": 28.0,
+        "min": 3,
+        "n_measured": 6
+      },
+      "any_non_exhaustive": true,
+      "any_truncated": true,
+      "benchmark": false,
+      "combined_value": {
+        "max": 5.466463414634147,
+        "mean": 5.130126943879057,
+        "median": 5.222015558698727,
+        "min": 4.635714285714286,
+        "n_measured": 6
+      },
+      "diagnosis_seconds": {
+        "max": 101.28040075302124,
+        "mean": 27.310999751091003,
+        "median": 1.457802414894104,
+        "min": 0.052330970764160156,
+        "n_measured": 12
+      },
+      "diagnosis_solver_calls": {
+        "max": 337,
+        "mean": 109.83333333333333,
+        "median": 70.5,
+        "min": 21,
+        "n_measured": 12
+      },
+      "efficiency_value": {
+        "max": 9.0,
+        "mean": 9.0,
+        "median": 9.0,
+        "min": 9.0,
+        "n_measured": 6
+      },
+      "gini": {
+        "max": 0.8499999999999999,
+        "mean": 0.35118376658231726,
+        "median": 0.30414653784219003,
+        "min": 0.1071428571428572,
+        "n_measured": 6
+      },
+      "label": "EQUITAB MCS + OWA @ lambda=0.5",
+      "lambda_value": 0.5,
+      "level_1_mus_size": {
+        "max": 55,
+        "mean": 9.75,
+        "median": 4.0,
+        "min": 0,
+        "n_measured": 12
+      },
+      "level_1_seconds": {
+        "max": 100.46318578720093,
+        "mean": 22.30365816752116,
+        "median": 1.457753300666809,
+        "min": 0.05228400230407715,
+        "n_measured": 12
+      },
+      "level_2_mus_size": {
+        "max": 55,
+        "mean": 21.75,
+        "median": 16.0,
+        "min": 0,
+        "n_measured": 4
+      },
+      "level_2_seconds": {
+        "max": 50.70656132698059,
+        "mean": 15.021165430545807,
+        "median": 4.62736701965332,
+        "min": 0.1233663558959961,
+        "n_measured": 4
+      },
+      "mean_incidence": {
+        "max": 1.75,
+        "mean": 1.0216666666666667,
+        "median": 1.115,
+        "min": 0.15,
+        "n_measured": 6
+      },
+      "method": "proposed_mcs_owa",
+      "minimality": {
+        "unknown": 6,
+        "verified_minimal": 6,
+        "verified_not_minimal": 0
+      },
+      "n_candidates": {
+        "max": 3,
+        "mean": 1.2,
+        "median": 1.0,
+        "min": 0,
+        "n_measured": 10
+      },
+      "n_records": 12,
+      "owa_value": {
+        "max": 1.9329268292682933,
+        "mean": 1.260253887758114,
+        "median": 1.4440311173974543,
+        "min": 0.27142857142857146,
+        "n_measured": 6
+      },
+      "poer_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "repair_seconds": {
+        "max": 64.70988488197327,
+        "mean": 28.42027370929718,
+        "median": 17.410714387893677,
+        "min": 0.23410272598266602,
+        "n_measured": 10
+      },
+      "repair_solver_calls": {
+        "max": 3053,
+        "mean": 682.8,
+        "median": 404.5,
+        "min": 65,
+        "n_measured": 10
+      },
+      "selected_cardinality": {
+        "max": 4,
+        "mean": 2.8333333333333335,
+        "median": 2.5,
+        "min": 2,
+        "n_measured": 6
+      },
+      "statuses": {
+        "completed": 6,
+        "infeasible_unrepaired": 4,
+        "timeout": 2
+      },
+      "total_incidence": {
+        "max": 108.0,
+        "mean": 45.166666666666664,
+        "median": 38.5,
+        "min": 3.0,
+        "n_measured": 6
+      },
+      "wall_seconds": {
+        "max": 151.9126808643341,
+        "mean": 51.17879597345988,
+        "median": 46.986602663993835,
+        "min": 0.4372546672821045,
+        "n_measured": 12
+      },
+      "worst_incidence": {
+        "max": 2.0,
+        "mean": 1.6666666666666667,
+        "median": 2.0,
+        "min": 1.0,
+        "n_measured": 6
+      }
+    }
+  ],
+  "n_records": 12,
+  "price_of_equitable_repair": [
+    {
+      "diagnosis_granularity": "course",
+      "efficiency_value": 9.0,
+      "instance_fingerprint": "sha256:760b3e0bcbd00dcd00077a506bb175cb55a1d87547bd3694298a147c610bccba",
+      "lambda_value": 0.5,
+      "method": "proposed_mcs_owa",
+      "owa_value": 1.4714285714285715,
+      "poer_status": "not_available",
+      "poer_value": null,
+      "run_index": 0,
+      "selected_cardinality": 2,
+      "total_incidence": 23.0,
+      "truncated": true,
+      "worst_incidence": 2.0
+    },
+    {
+      "diagnosis_granularity": "student",
+      "efficiency_value": 9.0,
+      "instance_fingerprint": "sha256:760b3e0bcbd00dcd00077a506bb175cb55a1d87547bd3694298a147c610bccba",
+      "lambda_value": 0.5,
+      "method": "proposed_mcs_owa",
+      "owa_value": 0.27142857142857146,
+      "poer_status": "not_available",
+      "poer_value": null,
+      "run_index": 0,
+      "selected_cardinality": 3,
+      "total_incidence": 3.0,
+      "truncated": true,
+      "worst_incidence": 1.0
+    },
+    {
+      "diagnosis_granularity": "two_level",
+      "efficiency_value": 9.0,
+      "instance_fingerprint": "sha256:760b3e0bcbd00dcd00077a506bb175cb55a1d87547bd3694298a147c610bccba",
+      "lambda_value": 0.5,
+      "method": "proposed_mcs_owa",
+      "owa_value": 0.8666666666666667,
+      "poer_status": "not_available",
+      "poer_value": null,
+      "run_index": 0,
+      "selected_cardinality": 2,
+      "total_incidence": 13.0,
+      "truncated": true,
+      "worst_incidence": 1.0
+    },
+    {
+      "diagnosis_granularity": "course",
+      "efficiency_value": null,
+      "instance_fingerprint": "sha256:ca4b84a55568e43cad4b4635bfec3cc50ac74f580f2bb93ae481d4699f17e2c3",
+      "lambda_value": 0.5,
+      "method": "proposed_mcs_owa",
+      "owa_value": null,
+      "poer_status": "not_available",
+      "poer_value": null,
+      "run_index": 0,
+      "selected_cardinality": null,
+      "total_incidence": null,
+      "truncated": true,
+      "worst_incidence": null
+    },
+    {
+      "diagnosis_granularity": "student",
+      "efficiency_value": null,
+      "instance_fingerprint": "sha256:ca4b84a55568e43cad4b4635bfec3cc50ac74f580f2bb93ae481d4699f17e2c3",
+      "lambda_value": 0.5,
+      "method": "proposed_mcs_owa",
+      "owa_value": null,
+      "poer_status": "not_available",
+      "poer_value": null,
+      "run_index": 0,
+      "selected_cardinality": null,
+      "total_incidence": null,
+      "truncated": true,
+      "worst_incidence": null
+    },
+    {
+      "diagnosis_granularity": "two_level",
+      "efficiency_value": null,
+      "instance_fingerprint": "sha256:ca4b84a55568e43cad4b4635bfec3cc50ac74f580f2bb93ae481d4699f17e2c3",
+      "lambda_value": 0.5,
+      "method": "proposed_mcs_owa",
+      "owa_value": null,
+      "poer_status": "not_available",
+      "poer_value": null,
+      "run_index": 0,
+      "selected_cardinality": null,
+      "total_incidence": null,
+      "truncated": true,
+      "worst_incidence": null
+    },
+    {
+      "diagnosis_granularity": "course",
+      "efficiency_value": 9.0,
+      "instance_fingerprint": "sha256:e198b9720b66007c2c4b5d9e1b7761bc3bd3316088269824c45f25db4f2992ad",
+      "lambda_value": 0.5,
+      "method": "proposed_mcs_owa",
+      "owa_value": 1.9329268292682933,
+      "poer_status": "not_available",
+      "poer_value": null,
+      "run_index": 0,
+      "selected_cardinality": 4,
+      "total_incidence": 70.0,
+      "truncated": true,
+      "worst_incidence": 2.0
+    },
+    {
+      "diagnosis_granularity": "student",
+      "efficiency_value": null,
+      "instance_fingerprint": "sha256:e198b9720b66007c2c4b5d9e1b7761bc3bd3316088269824c45f25db4f2992ad",
+      "lambda_value": 0.5,
+      "method": "proposed_mcs_owa",
+      "owa_value": null,
+      "poer_status": "not_available",
+      "poer_value": null,
+      "run_index": 0,
+      "selected_cardinality": null,
+      "total_incidence": null,
+      "truncated": true,
+      "worst_incidence": null
+    },
+    {
+      "diagnosis_granularity": "two_level",
+      "efficiency_value": 9.0,
+      "instance_fingerprint": "sha256:e198b9720b66007c2c4b5d9e1b7761bc3bd3316088269824c45f25db4f2992ad",
+      "lambda_value": 0.5,
+      "method": "proposed_mcs_owa",
+      "owa_value": 1.6024390243902442,
+      "poer_status": "not_available",
+      "poer_value": null,
+      "run_index": 0,
+      "selected_cardinality": 4,
+      "total_incidence": 54.0,
+      "truncated": true,
+      "worst_incidence": 2.0
+    },
+    {
+      "diagnosis_granularity": "course",
+      "efficiency_value": 9.0,
+      "instance_fingerprint": "sha256:e1bd30300bb435019037c1eac7a9a4bbfb0229f7f90a2558a9c14d4f2323bf27",
+      "lambda_value": 0.5,
+      "method": "proposed_mcs_owa",
+      "owa_value": 1.4166336633663372,
+      "poer_status": "not_available",
+      "poer_value": null,
+      "run_index": 0,
+      "selected_cardinality": 2,
+      "total_incidence": 108.0,
+      "truncated": true,
+      "worst_incidence": 2.0
+    },
+    {
+      "diagnosis_granularity": "student",
+      "efficiency_value": null,
+      "instance_fingerprint": "sha256:e1bd30300bb435019037c1eac7a9a4bbfb0229f7f90a2558a9c14d4f2323bf27",
+      "lambda_value": 0.5,
+      "method": "proposed_mcs_owa",
+      "owa_value": null,
+      "poer_status": "not_available",
+      "poer_value": null,
+      "run_index": 0,
+      "selected_cardinality": null,
+      "total_incidence": null,
+      "truncated": true,
+      "worst_incidence": null
+    },
+    {
+      "diagnosis_granularity": "two_level",
+      "efficiency_value": null,
+      "instance_fingerprint": "sha256:e1bd30300bb435019037c1eac7a9a4bbfb0229f7f90a2558a9c14d4f2323bf27",
+      "lambda_value": 0.5,
+      "method": "proposed_mcs_owa",
+      "owa_value": null,
+      "poer_status": "not_available",
+      "poer_value": null,
+      "run_index": 0,
+      "selected_cardinality": null,
+      "total_incidence": null,
+      "truncated": true,
+      "worst_incidence": null
+    }
+  ],
+  "run": {
+    "commit": "67e2fc45c4110cf438bb7d692640d5f8b6333bed",
+    "config_copy_path": "results/summary/20261007T1145Z__scale_study_quick__scq002.config.json",
+    "config_name": "scale_study_quick",
+    "experiment_id": "scq002",
+    "finished_at": "2026-10-07T12:30:29.674717+00:00",
+    "log_path": "results/logs/20261007T1145Z__scale_study_quick__scq002.log",
+    "n_records": 1,
+    "raw_path": "results/raw/20261007T1145Z__scale_study_quick__scq002.jsonl",
+    "seconds": 102.19456338882446,
+    "started_at": "2026-10-07T12:28:47.480110+00:00",
+    "summary_csv_path": "results/summary/20261007T1145Z__scale_study_quick__scq002.csv",
+    "summary_json_path": "results/summary/20261007T1145Z__scale_study_quick__scq002.json",
+    "working_tree_dirty": true
+  },
+  "scale": [
+    {
+      "affected_students": {
+        "max": 17,
+        "mean": 17.0,
+        "median": 17,
+        "min": 17,
+        "n_measured": 1
+      },
+      "any_non_exhaustive": true,
+      "any_truncated": true,
+      "benchmark": false,
+      "combined_value": {
+        "max": 5.235714285714286,
+        "mean": 5.235714285714286,
+        "median": 5.235714285714286,
+        "min": 5.235714285714286,
+        "n_measured": 1
+      },
+      "diagnosis_granularity": "course",
+      "diagnosis_seconds": {
+        "max": 0.052330970764160156,
+        "mean": 0.052330970764160156,
+        "median": 0.052330970764160156,
+        "min": 0.052330970764160156,
+        "n_measured": 1
+      },
+      "diagnosis_solver_calls": {
+        "max": 21,
+        "mean": 21.0,
+        "median": 21,
+        "min": 21,
+        "n_measured": 1
+      },
+      "efficiency_value": {
+        "max": 9.0,
+        "mean": 9.0,
+        "median": 9.0,
+        "min": 9.0,
+        "n_measured": 1
+      },
+      "gini": {
+        "max": 0.2934782608695652,
+        "mean": 0.2934782608695652,
+        "median": 0.2934782608695652,
+        "min": 0.2934782608695652,
+        "n_measured": 1
+      },
+      "label": "20 students / course",
+      "level_1_mus_size": {
+        "max": 3,
+        "mean": 3.0,
+        "median": 3,
+        "min": 3,
+        "n_measured": 1
+      },
+      "level_1_seconds": {
+        "max": 0.05228400230407715,
+        "mean": 0.05228400230407715,
+        "median": 0.05228400230407715,
+        "min": 0.05228400230407715,
+        "n_measured": 1
+      },
+      "level_2_mus_size": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "level_2_seconds": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "mean_incidence": {
+        "max": 1.15,
+        "mean": 1.15,
+        "median": 1.15,
+        "min": 1.15,
+        "n_measured": 1
+      },
+      "minimality": {
+        "unknown": 0,
+        "verified_minimal": 1,
+        "verified_not_minimal": 0
+      },
+      "n_candidates": {
+        "max": 1,
+        "mean": 1.0,
+        "median": 1,
+        "min": 1,
+        "n_measured": 1
+      },
+      "n_records": 1,
+      "n_students": 20,
+      "n_timeouts": 0,
+      "owa_value": {
+        "max": 1.4714285714285715,
+        "mean": 1.4714285714285715,
+        "median": 1.4714285714285715,
+        "min": 1.4714285714285715,
+        "n_measured": 1
+      },
+      "poer_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "repair_seconds": {
+        "max": 0.5160479545593262,
+        "mean": 0.5160479545593262,
+        "median": 0.5160479545593262,
+        "min": 0.5160479545593262,
+        "n_measured": 1
+      },
+      "repair_solver_calls": {
+        "max": 173,
+        "mean": 173.0,
+        "median": 173,
+        "min": 173,
+        "n_measured": 1
+      },
+      "selected_cardinality": {
+        "max": 2,
+        "mean": 2.0,
+        "median": 2,
+        "min": 2,
+        "n_measured": 1
+      },
+      "statuses": {
+        "completed": 1
+      },
+      "total_incidence": {
+        "max": 23.0,
+        "mean": 23.0,
+        "median": 23.0,
+        "min": 23.0,
+        "n_measured": 1
+      },
+      "wall_seconds": {
+        "max": 0.5856685638427734,
+        "mean": 0.5856685638427734,
+        "median": 0.5856685638427734,
+        "min": 0.5856685638427734,
+        "n_measured": 1
+      },
+      "worst_incidence": {
+        "max": 2.0,
+        "mean": 2.0,
+        "median": 2.0,
+        "min": 2.0,
+        "n_measured": 1
+      }
+    },
+    {
+      "affected_students": {
+        "max": 3,
+        "mean": 3.0,
+        "median": 3,
+        "min": 3,
+        "n_measured": 1
+      },
+      "any_non_exhaustive": true,
+      "any_truncated": true,
+      "benchmark": false,
+      "combined_value": {
+        "max": 4.635714285714286,
+        "mean": 4.635714285714286,
+        "median": 4.635714285714286,
+        "min": 4.635714285714286,
+        "n_measured": 1
+      },
+      "diagnosis_granularity": "student",
+      "diagnosis_seconds": {
+        "max": 0.2715718746185303,
+        "mean": 0.2715718746185303,
+        "median": 0.2715718746185303,
+        "min": 0.2715718746185303,
+        "n_measured": 1
+      },
+      "diagnosis_solver_calls": {
+        "max": 57,
+        "mean": 57.0,
+        "median": 57,
+        "min": 57,
+        "n_measured": 1
+      },
+      "efficiency_value": {
+        "max": 9.0,
+        "mean": 9.0,
+        "median": 9.0,
+        "min": 9.0,
+        "n_measured": 1
+      },
+      "gini": {
+        "max": 0.8499999999999999,
+        "mean": 0.8499999999999999,
+        "median": 0.8499999999999999,
+        "min": 0.8499999999999999,
+        "n_measured": 1
+      },
+      "label": "20 students / student",
+      "level_1_mus_size": {
+        "max": 13,
+        "mean": 13.0,
+        "median": 13,
+        "min": 13,
+        "n_measured": 1
+      },
+      "level_1_seconds": {
+        "max": 0.2715322971343994,
+        "mean": 0.2715322971343994,
+        "median": 0.2715322971343994,
+        "min": 0.2715322971343994,
+        "n_measured": 1
+      },
+      "level_2_mus_size": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "level_2_seconds": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "mean_incidence": {
+        "max": 0.15,
+        "mean": 0.15,
+        "median": 0.15,
+        "min": 0.15,
+        "n_measured": 1
+      },
+      "minimality": {
+        "unknown": 0,
+        "verified_minimal": 1,
+        "verified_not_minimal": 0
+      },
+      "n_candidates": {
+        "max": 3,
+        "mean": 3.0,
+        "median": 3,
+        "min": 3,
+        "n_measured": 1
+      },
+      "n_records": 1,
+      "n_students": 20,
+      "n_timeouts": 0,
+      "owa_value": {
+        "max": 0.27142857142857146,
+        "mean": 0.27142857142857146,
+        "median": 0.27142857142857146,
+        "min": 0.27142857142857146,
+        "n_measured": 1
+      },
+      "poer_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "repair_seconds": {
+        "max": 4.847360610961914,
+        "mean": 4.847360610961914,
+        "median": 4.847360610961914,
+        "min": 4.847360610961914,
+        "n_measured": 1
+      },
+      "repair_solver_calls": {
+        "max": 797,
+        "mean": 797.0,
+        "median": 797,
+        "min": 797,
+        "n_measured": 1
+      },
+      "selected_cardinality": {
+        "max": 3,
+        "mean": 3.0,
+        "median": 3,
+        "min": 3,
+        "n_measured": 1
+      },
+      "statuses": {
+        "completed": 1
+      },
+      "total_incidence": {
+        "max": 3.0,
+        "mean": 3.0,
+        "median": 3.0,
+        "min": 3.0,
+        "n_measured": 1
+      },
+      "wall_seconds": {
+        "max": 5.141621828079224,
+        "mean": 5.141621828079224,
+        "median": 5.141621828079224,
+        "min": 5.141621828079224,
+        "n_measured": 1
+      },
+      "worst_incidence": {
+        "max": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "n_measured": 1
+      }
+    },
+    {
+      "affected_students": {
+        "max": 13,
+        "mean": 13.0,
+        "median": 13,
+        "min": 13,
+        "n_measured": 1
+      },
+      "any_non_exhaustive": true,
+      "any_truncated": true,
+      "benchmark": false,
+      "combined_value": {
+        "max": 4.933333333333334,
+        "mean": 4.933333333333334,
+        "median": 4.933333333333334,
+        "min": 4.933333333333334,
+        "n_measured": 1
+      },
+      "diagnosis_granularity": "two_level",
+      "diagnosis_seconds": {
+        "max": 0.18262028694152832,
+        "mean": 0.18262028694152832,
+        "median": 0.18262028694152832,
+        "min": 0.18262028694152832,
+        "n_measured": 1
+      },
+      "diagnosis_solver_calls": {
+        "max": 52,
+        "mean": 52.0,
+        "median": 52,
+        "min": 52,
+        "n_measured": 1
+      },
+      "efficiency_value": {
+        "max": 9.0,
+        "mean": 9.0,
+        "median": 9.0,
+        "min": 9.0,
+        "n_measured": 1
+      },
+      "gini": {
+        "max": 0.34999999999999987,
+        "mean": 0.34999999999999987,
+        "median": 0.34999999999999987,
+        "min": 0.34999999999999987,
+        "n_measured": 1
+      },
+      "label": "20 students / two_level",
+      "level_1_mus_size": {
+        "max": 3,
+        "mean": 3.0,
+        "median": 3,
+        "min": 3,
+        "n_measured": 1
+      },
+      "level_1_seconds": {
+        "max": 0.05910062789916992,
+        "mean": 0.05910062789916992,
+        "median": 0.05910062789916992,
+        "min": 0.05910062789916992,
+        "n_measured": 1
+      },
+      "level_2_mus_size": {
+        "max": 13,
+        "mean": 13.0,
+        "median": 13,
+        "min": 13,
+        "n_measured": 1
+      },
+      "level_2_seconds": {
+        "max": 0.1233663558959961,
+        "mean": 0.1233663558959961,
+        "median": 0.1233663558959961,
+        "min": 0.1233663558959961,
+        "n_measured": 1
+      },
+      "mean_incidence": {
+        "max": 0.65,
+        "mean": 0.65,
+        "median": 0.65,
+        "min": 0.65,
+        "n_measured": 1
+      },
+      "minimality": {
+        "unknown": 0,
+        "verified_minimal": 1,
+        "verified_not_minimal": 0
+      },
+      "n_candidates": {
+        "max": 3,
+        "mean": 3.0,
+        "median": 3,
+        "min": 3,
+        "n_measured": 1
+      },
+      "n_records": 1,
+      "n_students": 20,
+      "n_timeouts": 0,
+      "owa_value": {
+        "max": 0.8666666666666667,
+        "mean": 0.8666666666666667,
+        "median": 0.8666666666666667,
+        "min": 0.8666666666666667,
+        "n_measured": 1
+      },
+      "poer_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "repair_seconds": {
+        "max": 0.23410272598266602,
+        "mean": 0.23410272598266602,
+        "median": 0.23410272598266602,
+        "min": 0.23410272598266602,
+        "n_measured": 1
+      },
+      "repair_solver_calls": {
+        "max": 100,
+        "mean": 100.0,
+        "median": 100,
+        "min": 100,
+        "n_measured": 1
+      },
+      "selected_cardinality": {
+        "max": 2,
+        "mean": 2.0,
+        "median": 2,
+        "min": 2,
+        "n_measured": 1
+      },
+      "statuses": {
+        "completed": 1
+      },
+      "total_incidence": {
+        "max": 13.0,
+        "mean": 13.0,
+        "median": 13.0,
+        "min": 13.0,
+        "n_measured": 1
+      },
+      "wall_seconds": {
+        "max": 0.4372546672821045,
+        "mean": 0.4372546672821045,
+        "median": 0.4372546672821045,
+        "min": 0.4372546672821045,
+        "n_measured": 1
+      },
+      "worst_incidence": {
+        "max": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "n_measured": 1
+      }
+    },
+    {
+      "affected_students": {
+        "max": 40,
+        "mean": 40.0,
+        "median": 40,
+        "min": 40,
+        "n_measured": 1
+      },
+      "any_non_exhaustive": true,
+      "any_truncated": true,
+      "benchmark": false,
+      "combined_value": {
+        "max": 5.466463414634147,
+        "mean": 5.466463414634147,
+        "median": 5.466463414634147,
+        "min": 5.466463414634147,
+        "n_measured": 1
+      },
+      "diagnosis_granularity": "course",
+      "diagnosis_seconds": {
+        "max": 0.12816357612609863,
+        "mean": 0.12816357612609863,
+        "median": 0.12816357612609863,
+        "min": 0.12816357612609863,
+        "n_measured": 1
+      },
+      "diagnosis_solver_calls": {
+        "max": 26,
+        "mean": 26.0,
+        "median": 26,
+        "min": 26,
+        "n_measured": 1
+      },
+      "efficiency_value": {
+        "max": 9.0,
+        "mean": 9.0,
+        "median": 9.0,
+        "min": 9.0,
+        "n_measured": 1
+      },
+      "gini": {
+        "max": 0.1071428571428572,
+        "mean": 0.1071428571428572,
+        "median": 0.1071428571428572,
+        "min": 0.1071428571428572,
+        "n_measured": 1
+      },
+      "label": "40 students / course",
+      "level_1_mus_size": {
+        "max": 3,
+        "mean": 3.0,
+        "median": 3,
+        "min": 3,
+        "n_measured": 1
+      },
+      "level_1_seconds": {
+        "max": 0.1281287670135498,
+        "mean": 0.1281287670135498,
+        "median": 0.1281287670135498,
+        "min": 0.1281287670135498,
+        "n_measured": 1
+      },
+      "level_2_mus_size": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "level_2_seconds": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "mean_incidence": {
+        "max": 1.75,
+        "mean": 1.75,
+        "median": 1.75,
+        "min": 1.75,
+        "n_measured": 1
+      },
+      "minimality": {
+        "unknown": 0,
+        "verified_minimal": 1,
+        "verified_not_minimal": 0
+      },
+      "n_candidates": {
+        "max": 1,
+        "mean": 1.0,
+        "median": 1,
+        "min": 1,
+        "n_measured": 1
+      },
+      "n_records": 1,
+      "n_students": 40,
+      "n_timeouts": 0,
+      "owa_value": {
+        "max": 1.9329268292682933,
+        "mean": 1.9329268292682933,
+        "median": 1.9329268292682933,
+        "min": 1.9329268292682933,
+        "n_measured": 1
+      },
+      "poer_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "repair_seconds": {
+        "max": 1.609971046447754,
+        "mean": 1.609971046447754,
+        "median": 1.609971046447754,
+        "min": 1.609971046447754,
+        "n_measured": 1
+      },
+      "repair_solver_calls": {
+        "max": 378,
+        "mean": 378.0,
+        "median": 378,
+        "min": 378,
+        "n_measured": 1
+      },
+      "selected_cardinality": {
+        "max": 4,
+        "mean": 4.0,
+        "median": 4,
+        "min": 4,
+        "n_measured": 1
+      },
+      "statuses": {
+        "completed": 1
+      },
+      "total_incidence": {
+        "max": 70.0,
+        "mean": 70.0,
+        "median": 70.0,
+        "min": 70.0,
+        "n_measured": 1
+      },
+      "wall_seconds": {
+        "max": 1.764192819595337,
+        "mean": 1.764192819595337,
+        "median": 1.764192819595337,
+        "min": 1.764192819595337,
+        "n_measured": 1
+      },
+      "worst_incidence": {
+        "max": 2.0,
+        "mean": 2.0,
+        "median": 2.0,
+        "min": 2.0,
+        "n_measured": 1
+      }
+    },
+    {
+      "affected_students": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "any_non_exhaustive": true,
+      "any_truncated": true,
+      "benchmark": false,
+      "combined_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "diagnosis_granularity": "student",
+      "diagnosis_seconds": {
+        "max": 0.3770303726196289,
+        "mean": 0.3770303726196289,
+        "median": 0.3770303726196289,
+        "min": 0.3770303726196289,
+        "n_measured": 1
+      },
+      "diagnosis_solver_calls": {
+        "max": 101,
+        "mean": 101.0,
+        "median": 101,
+        "min": 101,
+        "n_measured": 1
+      },
+      "efficiency_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "gini": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "label": "40 students / student",
+      "level_1_mus_size": {
+        "max": 19,
+        "mean": 19.0,
+        "median": 19,
+        "min": 19,
+        "n_measured": 1
+      },
+      "level_1_seconds": {
+        "max": 0.3769834041595459,
+        "mean": 0.3769834041595459,
+        "median": 0.3769834041595459,
+        "min": 0.3769834041595459,
+        "n_measured": 1
+      },
+      "level_2_mus_size": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "level_2_seconds": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "mean_incidence": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "minimality": {
+        "unknown": 1,
+        "verified_minimal": 0,
+        "verified_not_minimal": 0
+      },
+      "n_candidates": {
+        "max": 0,
+        "mean": 0.0,
+        "median": 0,
+        "min": 0,
+        "n_measured": 1
+      },
+      "n_records": 1,
+      "n_students": 40,
+      "n_timeouts": 0,
+      "owa_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "poer_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "repair_seconds": {
+        "max": 60.879942655563354,
+        "mean": 60.879942655563354,
+        "median": 60.879942655563354,
+        "min": 60.879942655563354,
+        "n_measured": 1
+      },
+      "repair_solver_calls": {
+        "max": 3053,
+        "mean": 3053.0,
+        "median": 3053,
+        "min": 3053,
+        "n_measured": 1
+      },
+      "selected_cardinality": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "statuses": {
+        "infeasible_unrepaired": 1
+      },
+      "total_incidence": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "wall_seconds": {
+        "max": 61.25962710380554,
+        "mean": 61.25962710380554,
+        "median": 61.25962710380554,
+        "min": 61.25962710380554,
+        "n_measured": 1
+      },
+      "worst_incidence": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      }
+    },
+    {
+      "affected_students": {
+        "max": 39,
+        "mean": 39.0,
+        "median": 39,
+        "min": 39,
+        "n_measured": 1
+      },
+      "any_non_exhaustive": true,
+      "any_truncated": true,
+      "benchmark": false,
+      "combined_value": {
+        "max": 5.301219512195122,
+        "mean": 5.301219512195122,
+        "median": 5.301219512195122,
+        "min": 5.301219512195122,
+        "n_measured": 1
+      },
+      "diagnosis_granularity": "two_level",
+      "diagnosis_seconds": {
+        "max": 0.36284351348876953,
+        "mean": 0.36284351348876953,
+        "median": 0.36284351348876953,
+        "min": 0.36284351348876953,
+        "n_measured": 1
+      },
+      "diagnosis_solver_calls": {
+        "max": 68,
+        "mean": 68.0,
+        "median": 68,
+        "min": 68,
+        "n_measured": 1
+      },
+      "efficiency_value": {
+        "max": 9.0,
+        "mean": 9.0,
+        "median": 9.0,
+        "min": 9.0,
+        "n_measured": 1
+      },
+      "gini": {
+        "max": 0.19166666666666665,
+        "mean": 0.19166666666666665,
+        "median": 0.19166666666666665,
+        "min": 0.19166666666666665,
+        "n_measured": 1
+      },
+      "label": "40 students / two_level",
+      "level_1_mus_size": {
+        "max": 3,
+        "mean": 3.0,
+        "median": 3,
+        "min": 3,
+        "n_measured": 1
+      },
+      "level_1_seconds": {
+        "max": 0.09834742546081543,
+        "mean": 0.09834742546081543,
+        "median": 0.09834742546081543,
+        "min": 0.09834742546081543,
+        "n_measured": 1
+      },
+      "level_2_mus_size": {
+        "max": 19,
+        "mean": 19.0,
+        "median": 19,
+        "min": 19,
+        "n_measured": 1
+      },
+      "level_2_seconds": {
+        "max": 0.26426172256469727,
+        "mean": 0.26426172256469727,
+        "median": 0.26426172256469727,
+        "min": 0.26426172256469727,
+        "n_measured": 1
+      },
+      "mean_incidence": {
+        "max": 1.35,
+        "mean": 1.35,
+        "median": 1.35,
+        "min": 1.35,
+        "n_measured": 1
+      },
+      "minimality": {
+        "unknown": 0,
+        "verified_minimal": 1,
+        "verified_not_minimal": 0
+      },
+      "n_candidates": {
+        "max": 3,
+        "mean": 3.0,
+        "median": 3,
+        "min": 3,
+        "n_measured": 1
+      },
+      "n_records": 1,
+      "n_students": 40,
+      "n_timeouts": 0,
+      "owa_value": {
+        "max": 1.6024390243902442,
+        "mean": 1.6024390243902442,
+        "median": 1.6024390243902442,
+        "min": 1.6024390243902442,
+        "n_measured": 1
+      },
+      "poer_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "repair_seconds": {
+        "max": 1.1988236904144287,
+        "mean": 1.1988236904144287,
+        "median": 1.1988236904144287,
+        "min": 1.1988236904144287,
+        "n_measured": 1
+      },
+      "repair_solver_calls": {
+        "max": 378,
+        "mean": 378.0,
+        "median": 378,
+        "min": 378,
+        "n_measured": 1
+      },
+      "selected_cardinality": {
+        "max": 4,
+        "mean": 4.0,
+        "median": 4,
+        "min": 4,
+        "n_measured": 1
+      },
+      "statuses": {
+        "completed": 1
+      },
+      "total_incidence": {
+        "max": 54.0,
+        "mean": 54.0,
+        "median": 54.0,
+        "min": 54.0,
+        "n_measured": 1
+      },
+      "wall_seconds": {
+        "max": 1.5978116989135742,
+        "mean": 1.5978116989135742,
+        "median": 1.5978116989135742,
+        "min": 1.5978116989135742,
+        "n_measured": 1
+      },
+      "worst_incidence": {
+        "max": 2.0,
+        "mean": 2.0,
+        "median": 2.0,
+        "min": 2.0,
+        "n_measured": 1
+      }
+    },
+    {
+      "affected_students": {
+        "max": 82,
+        "mean": 82.0,
+        "median": 82,
+        "min": 82,
+        "n_measured": 1
+      },
+      "any_non_exhaustive": true,
+      "any_truncated": true,
+      "benchmark": false,
+      "combined_value": {
+        "max": 5.2083168316831685,
+        "mean": 5.2083168316831685,
+        "median": 5.2083168316831685,
+        "min": 5.2083168316831685,
+        "n_measured": 1
+      },
+      "diagnosis_granularity": "course",
+      "diagnosis_seconds": {
+        "max": 2.538574457168579,
+        "mean": 2.538574457168579,
+        "median": 2.538574457168579,
+        "min": 2.538574457168579,
+        "n_measured": 1
+      },
+      "diagnosis_solver_calls": {
+        "max": 43,
+        "mean": 43.0,
+        "median": 43,
+        "min": 43,
+        "n_measured": 1
+      },
+      "efficiency_value": {
+        "max": 9.0,
+        "mean": 9.0,
+        "median": 9.0,
+        "min": 9.0,
+        "n_measured": 1
+      },
+      "gini": {
+        "max": 0.3148148148148149,
+        "mean": 0.3148148148148149,
+        "median": 0.3148148148148149,
+        "min": 0.3148148148148149,
+        "n_measured": 1
+      },
+      "label": "100 students / course",
+      "level_1_mus_size": {
+        "max": 4,
+        "mean": 4.0,
+        "median": 4,
+        "min": 4,
+        "n_measured": 1
+      },
+      "level_1_seconds": {
+        "max": 2.5385231971740723,
+        "mean": 2.5385231971740723,
+        "median": 2.5385231971740723,
+        "min": 2.5385231971740723,
+        "n_measured": 1
+      },
+      "level_2_mus_size": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "level_2_seconds": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "mean_incidence": {
+        "max": 1.08,
+        "mean": 1.08,
+        "median": 1.08,
+        "min": 1.08,
+        "n_measured": 1
+      },
+      "minimality": {
+        "unknown": 0,
+        "verified_minimal": 1,
+        "verified_not_minimal": 0
+      },
+      "n_candidates": {
+        "max": 1,
+        "mean": 1.0,
+        "median": 1,
+        "min": 1,
+        "n_measured": 1
+      },
+      "n_records": 1,
+      "n_students": 100,
+      "n_timeouts": 0,
+      "owa_value": {
+        "max": 1.4166336633663372,
+        "mean": 1.4166336633663372,
+        "median": 1.4166336633663372,
+        "min": 1.4166336633663372,
+        "n_measured": 1
+      },
+      "poer_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "repair_seconds": {
+        "max": 29.97406816482544,
+        "mean": 29.97406816482544,
+        "median": 29.97406816482544,
+        "min": 29.97406816482544,
+        "n_measured": 1
+      },
+      "repair_solver_calls": {
+        "max": 431,
+        "mean": 431.0,
+        "median": 431,
+        "min": 431,
+        "n_measured": 1
+      },
+      "selected_cardinality": {
+        "max": 2,
+        "mean": 2.0,
+        "median": 2,
+        "min": 2,
+        "n_measured": 1
+      },
+      "statuses": {
+        "completed": 1
+      },
+      "total_incidence": {
+        "max": 108.0,
+        "mean": 108.0,
+        "median": 108.0,
+        "min": 108.0,
+        "n_measured": 1
+      },
+      "wall_seconds": {
+        "max": 32.71357822418213,
+        "mean": 32.71357822418213,
+        "median": 32.71357822418213,
+        "min": 32.71357822418213,
+        "n_measured": 1
+      },
+      "worst_incidence": {
+        "max": 2.0,
+        "mean": 2.0,
+        "median": 2.0,
+        "min": 2.0,
+        "n_measured": 1
+      }
+    },
+    {
+      "affected_students": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "any_non_exhaustive": true,
+      "any_truncated": true,
+      "benchmark": false,
+      "combined_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "diagnosis_granularity": "student",
+      "diagnosis_seconds": {
+        "max": 23.564464569091797,
+        "mean": 23.564464569091797,
+        "median": 23.564464569091797,
+        "min": 23.564464569091797,
+        "n_measured": 1
+      },
+      "diagnosis_solver_calls": {
+        "max": 337,
+        "mean": 337.0,
+        "median": 337,
+        "min": 337,
+        "n_measured": 1
+      },
+      "efficiency_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "gini": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "label": "100 students / student",
+      "level_1_mus_size": {
+        "max": 55,
+        "mean": 55.0,
+        "median": 55,
+        "min": 55,
+        "n_measured": 1
+      },
+      "level_1_seconds": {
+        "max": 23.564412117004395,
+        "mean": 23.564412117004395,
+        "median": 23.564412117004395,
+        "min": 23.564412117004395,
+        "n_measured": 1
+      },
+      "level_2_mus_size": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "level_2_seconds": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "mean_incidence": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "minimality": {
+        "unknown": 1,
+        "verified_minimal": 0,
+        "verified_not_minimal": 0
+      },
+      "n_candidates": {
+        "max": 0,
+        "mean": 0.0,
+        "median": 0,
+        "min": 0,
+        "n_measured": 1
+      },
+      "n_records": 1,
+      "n_students": 100,
+      "n_timeouts": 0,
+      "owa_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "poer_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "repair_seconds": {
+        "max": 60.065499782562256,
+        "mean": 60.065499782562256,
+        "median": 60.065499782562256,
+        "min": 60.065499782562256,
+        "n_measured": 1
+      },
+      "repair_solver_calls": {
+        "max": 832,
+        "mean": 832.0,
+        "median": 832,
+        "min": 832,
+        "n_measured": 1
+      },
+      "selected_cardinality": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "statuses": {
+        "infeasible_unrepaired": 1
+      },
+      "total_incidence": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "wall_seconds": {
+        "max": 83.6322729587555,
+        "mean": 83.6322729587555,
+        "median": 83.6322729587555,
+        "min": 83.6322729587555,
+        "n_measured": 1
+      },
+      "worst_incidence": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      }
+    },
+    {
+      "affected_students": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "any_non_exhaustive": true,
+      "any_truncated": true,
+      "benchmark": false,
+      "combined_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "diagnosis_granularity": "two_level",
+      "diagnosis_seconds": {
+        "max": 11.816510438919067,
+        "mean": 11.816510438919067,
+        "median": 11.816510438919067,
+        "min": 11.816510438919067,
+        "n_measured": 1
+      },
+      "diagnosis_solver_calls": {
+        "max": 138,
+        "mean": 138.0,
+        "median": 138,
+        "min": 138,
+        "n_measured": 1
+      },
+      "efficiency_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "gini": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "label": "100 students / two_level",
+      "level_1_mus_size": {
+        "max": 4,
+        "mean": 4.0,
+        "median": 4,
+        "min": 4,
+        "n_measured": 1
+      },
+      "level_1_seconds": {
+        "max": 2.8254449367523193,
+        "mean": 2.8254449367523193,
+        "median": 2.8254449367523193,
+        "min": 2.8254449367523193,
+        "n_measured": 1
+      },
+      "level_2_mus_size": {
+        "max": 55,
+        "mean": 55.0,
+        "median": 55,
+        "min": 55,
+        "n_measured": 1
+      },
+      "level_2_seconds": {
+        "max": 8.990472316741943,
+        "mean": 8.990472316741943,
+        "median": 8.990472316741943,
+        "min": 8.990472316741943,
+        "n_measured": 1
+      },
+      "mean_incidence": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "minimality": {
+        "unknown": 1,
+        "verified_minimal": 0,
+        "verified_not_minimal": 0
+      },
+      "n_candidates": {
+        "max": 0,
+        "mean": 0.0,
+        "median": 0,
+        "min": 0,
+        "n_measured": 1
+      },
+      "n_records": 1,
+      "n_students": 100,
+      "n_timeouts": 0,
+      "owa_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "poer_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "repair_seconds": {
+        "max": 60.1670355796814,
+        "mean": 60.1670355796814,
+        "median": 60.1670355796814,
+        "min": 60.1670355796814,
+        "n_measured": 1
+      },
+      "repair_solver_calls": {
+        "max": 621,
+        "mean": 621.0,
+        "median": 621,
+        "min": 621,
+        "n_measured": 1
+      },
+      "selected_cardinality": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "statuses": {
+        "infeasible_unrepaired": 1
+      },
+      "total_incidence": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "wall_seconds": {
+        "max": 72.08702325820923,
+        "mean": 72.08702325820923,
+        "median": 72.08702325820923,
+        "min": 72.08702325820923,
+        "n_measured": 1
+      },
+      "worst_incidence": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      }
+    },
+    {
+      "affected_students": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "any_non_exhaustive": true,
+      "any_truncated": true,
+      "benchmark": false,
+      "combined_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "diagnosis_granularity": "course",
+      "diagnosis_seconds": {
+        "max": 86.69425845146179,
+        "mean": 86.69425845146179,
+        "median": 86.69425845146179,
+        "min": 86.69425845146179,
+        "n_measured": 1
+      },
+      "diagnosis_solver_calls": {
+        "max": 73,
+        "mean": 73.0,
+        "median": 73,
+        "min": 73,
+        "n_measured": 1
+      },
+      "efficiency_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "gini": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "label": "300 students / course",
+      "level_1_mus_size": {
+        "max": 5,
+        "mean": 5.0,
+        "median": 5,
+        "min": 5,
+        "n_measured": 1
+      },
+      "level_1_seconds": {
+        "max": 86.69421076774597,
+        "mean": 86.69421076774597,
+        "median": 86.69421076774597,
+        "min": 86.69421076774597,
+        "n_measured": 1
+      },
+      "level_2_mus_size": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "level_2_seconds": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "mean_incidence": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "minimality": {
+        "unknown": 1,
+        "verified_minimal": 0,
+        "verified_not_minimal": 0
+      },
+      "n_candidates": {
+        "max": 0,
+        "mean": 0.0,
+        "median": 0,
+        "min": 0,
+        "n_measured": 1
+      },
+      "n_records": 1,
+      "n_students": 300,
+      "n_timeouts": 0,
+      "owa_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "poer_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "repair_seconds": {
+        "max": 64.70988488197327,
+        "mean": 64.70988488197327,
+        "median": 64.70988488197327,
+        "min": 64.70988488197327,
+        "n_measured": 1
+      },
+      "repair_solver_calls": {
+        "max": 65,
+        "mean": 65.0,
+        "median": 65,
+        "min": 65,
+        "n_measured": 1
+      },
+      "selected_cardinality": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "statuses": {
+        "infeasible_unrepaired": 1
+      },
+      "total_incidence": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "wall_seconds": {
+        "max": 151.9126808643341,
+        "mean": 151.9126808643341,
+        "median": 151.9126808643341,
+        "min": 151.9126808643341,
+        "n_measured": 1
+      },
+      "worst_incidence": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      }
+    },
+    {
+      "affected_students": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "any_non_exhaustive": false,
+      "any_truncated": true,
+      "benchmark": false,
+      "combined_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "diagnosis_granularity": "student",
+      "diagnosis_seconds": {
+        "max": 100.46322774887085,
+        "mean": 100.46322774887085,
+        "median": 100.46322774887085,
+        "min": 100.46322774887085,
+        "n_measured": 1
+      },
+      "diagnosis_solver_calls": {
+        "max": 268,
+        "mean": 268.0,
+        "median": 268,
+        "min": 268,
+        "n_measured": 1
+      },
+      "efficiency_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "gini": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "label": "300 students / student",
+      "level_1_mus_size": {
+        "max": 0,
+        "mean": 0.0,
+        "median": 0,
+        "min": 0,
+        "n_measured": 1
+      },
+      "level_1_seconds": {
+        "max": 100.46318578720093,
+        "mean": 100.46318578720093,
+        "median": 100.46318578720093,
+        "min": 100.46318578720093,
+        "n_measured": 1
+      },
+      "level_2_mus_size": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "level_2_seconds": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "mean_incidence": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "minimality": {
+        "unknown": 1,
+        "verified_minimal": 0,
+        "verified_not_minimal": 0
+      },
+      "n_candidates": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "n_records": 1,
+      "n_students": 300,
+      "n_timeouts": 1,
+      "owa_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "poer_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "repair_seconds": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "repair_solver_calls": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "selected_cardinality": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "statuses": {
+        "timeout": 1
+      },
+      "total_incidence": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "wall_seconds": {
+        "max": 100.96395492553711,
+        "mean": 100.96395492553711,
+        "median": 100.96395492553711,
+        "min": 100.96395492553711,
+        "n_measured": 1
+      },
+      "worst_incidence": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      }
+    },
+    {
+      "affected_students": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "any_non_exhaustive": false,
+      "any_truncated": true,
+      "benchmark": false,
+      "combined_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "diagnosis_granularity": "two_level",
+      "diagnosis_seconds": {
+        "max": 101.28040075302124,
+        "mean": 101.28040075302124,
+        "median": 101.28040075302124,
+        "min": 101.28040075302124,
+        "n_measured": 1
+      },
+      "diagnosis_solver_calls": {
+        "max": 134,
+        "mean": 134.0,
+        "median": 134,
+        "min": 134,
+        "n_measured": 1
+      },
+      "efficiency_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "gini": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "label": "300 students / two_level",
+      "level_1_mus_size": {
+        "max": 5,
+        "mean": 5.0,
+        "median": 5,
+        "min": 5,
+        "n_measured": 1
+      },
+      "level_1_seconds": {
+        "max": 50.57174468040466,
+        "mean": 50.57174468040466,
+        "median": 50.57174468040466,
+        "min": 50.57174468040466,
+        "n_measured": 1
+      },
+      "level_2_mus_size": {
+        "max": 0,
+        "mean": 0.0,
+        "median": 0,
+        "min": 0,
+        "n_measured": 1
+      },
+      "level_2_seconds": {
+        "max": 50.70656132698059,
+        "mean": 50.70656132698059,
+        "median": 50.70656132698059,
+        "min": 50.70656132698059,
+        "n_measured": 1
+      },
+      "mean_incidence": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "minimality": {
+        "unknown": 1,
+        "verified_minimal": 0,
+        "verified_not_minimal": 0
+      },
+      "n_candidates": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "n_records": 1,
+      "n_students": 300,
+      "n_timeouts": 1,
+      "owa_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "poer_value": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "repair_seconds": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "repair_solver_calls": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "selected_cardinality": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "statuses": {
+        "timeout": 1
+      },
+      "total_incidence": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      },
+      "wall_seconds": {
+        "max": 102.04986476898193,
+        "mean": 102.04986476898193,
+        "median": 102.04986476898193,
+        "min": 102.04986476898193,
+        "n_measured": 1
+      },
+      "worst_incidence": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n_measured": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+[12:33:07] experiment abl_a3 config='ablation_a3_sectioning_fixed'
+[12:33:07] commit=67e2fc45c4110cf438bb7d692640d5f8b6333bed dirty=True
+[12:33:07] environment={"cpu_count": 2, "machine": "x86_64", "ortools_version": "9.15.6755", "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35", "processor": "x86_64", "python_version": "3.10.12"}
+[12:33:07] WARNING working tree has uncommitted changes: this result cannot be reproduced from the recorded commit alone
+[12:33:07] 1 cells planned
+[12:33:07] cell 1/1 syn_c5_s40/proposed_mcs_owa/course/lambda=0.5/rep=0
+[12:33:07]   provisioned syn_c5_s40: {"classes": 10, "conflict_pairs": 45, "courses": 5, "distributions": 0, "rooms": 3, "student_class_vars": 160, "students": 40} induction=capacity tightening at beta=0.550
+[12:33:07]   baseline feasibility probe: INFEASIBLE in 0.00s
+[12:33:07]   -> status=completed cardinality=2 efficiency=3.0 owa=1.2195121951219516 truncated=True wall=0.48s
+[12:33:07] done: 1 records in 0.5s -> results/raw/20261007T1234Z__ablation_a3_sectioning_fixed__abl_a3.jsonl

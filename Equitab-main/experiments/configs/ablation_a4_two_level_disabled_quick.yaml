@@ -1,0 +1,42 @@
+name: ablation_a4_two_level_disabled_quick
+description: >
+  A4 under budgets small enough to execute in short steps on a 2-vCPU
+  machine. Same cells as ablation_a4_two_level_disabled.yaml, tighter budgets:
+  a result here means "within 100 s of diagnosis budget and 60 s of repair
+  budget", which is a weaker statement than the same cell under the 240 s
+  budgets of the full config. The budgets are recorded on every record, so the
+  two are never confused.
+  A4 removes the two-level scheme: the instance is diagnosed at a single
+  granularity, course and student, so the cost of each extreme is visible. A
+  student-granularity failure here is the expected negative result and is
+  retained.
+
+ablation: a4_two_level_disabled
+seed: 0
+workers: 2
+
+instances:
+  - label: syn_c5_s40
+    source: synthetic
+    generator:
+      n_courses: 5
+      sections_per_course: 2
+      n_students: 40
+      courses_per_student: 2
+      n_rooms: 3
+      room_capacity: 18
+      class_limit: 18
+      n_periods: 3
+      seed: 11
+    induction: {method: capacity_tighten, parameter: 0.55, seed: 0}
+
+methods: [proposed_mcs_owa]
+granularities: [course, student]
+lambdas: [0.5]
+budgets:
+  solve_time_limit_seconds: 25
+  call_time_limit_seconds: 20
+  diagnosis_budget_seconds: 100
+  repair_budget_seconds: 60
+  max_candidates: 6
+  duplicate_patience: 12

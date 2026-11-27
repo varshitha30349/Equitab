@@ -1,0 +1,51 @@
+name: scale_study
+description: >
+  Diagnosis cost against instance size and relaxable granularity. Student
+  granularity is expected to time out before two-level does; those timeouts are
+  the finding and are retained in the results rather than filtered out.
+
+seed: 0
+workers: 2
+
+instances:
+
+# beta differs per size on purpose. A single tightening factor does not make
+# every size infeasible: at beta = 0.5 the 20- and 40-student instances remain
+# feasible, while the 100- and 300-student instances are already infeasible at
+# 0.7. Each beta below is the largest value measured to still yield an
+# infeasible instance for that size (feasibility probes: s20 and s40 feasible
+# at 0.5, infeasible at 0.45; s100 and s300 feasible at 0.8, infeasible at
+# 0.7). Using one beta everywhere would have meant comparing diagnosis cost on
+# instances that have nothing to diagnose.
+  - label: s20
+    source: synthetic
+    generator: {n_courses: 4, sections_per_course: 2, n_students: 20, courses_per_student: 2, n_rooms: 3, room_capacity: 12, class_limit: 12, n_periods: 3, seed: 20}
+    induction: {method: capacity_tighten, parameter: 0.45, seed: 0}
+  - label: s40
+    source: synthetic
+    generator: {n_courses: 5, sections_per_course: 2, n_students: 40, courses_per_student: 2, n_rooms: 3, room_capacity: 18, class_limit: 18, n_periods: 3, seed: 40}
+    induction: {method: capacity_tighten, parameter: 0.45, seed: 0}
+  - label: s100
+    source: synthetic
+    generator: {n_courses: 6, sections_per_course: 3, n_students: 100, courses_per_student: 3, n_rooms: 5, room_capacity: 25, class_limit: 25, n_periods: 4, seed: 100}
+    induction: {method: capacity_tighten, parameter: 0.7, seed: 0}
+  - label: s300
+    source: synthetic
+    generator: {n_courses: 8, sections_per_course: 4, n_students: 300, courses_per_student: 3, n_rooms: 8, room_capacity: 40, class_limit: 40, n_periods: 5, seed: 300}
+    induction: {method: capacity_tighten, parameter: 0.7, seed: 0}
+
+methods: [proposed_mcs_owa]
+granularities: [course, student, two_level]
+lambdas: [0.5]
+diagnosis_method: deletion
+owa_scheme: decreasing
+
+budgets:
+  solve_time_limit_seconds: 60
+  call_time_limit_seconds: 30
+  diagnosis_budget_seconds: 420
+  repair_budget_seconds: 300
+  max_candidates: 3
+  duplicate_patience: 8
+
+repeats: 1

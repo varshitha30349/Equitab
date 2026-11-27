@@ -1,0 +1,43 @@
+name: lambda_sweep
+description: >
+  The proposed method at five lambda values on the same instance. Each lambda
+  is solved and recorded separately. No monotonic relationship between lambda
+  and the selected repair is assumed; if the selection does not change, that is
+  the measurement.
+
+seed: 0
+workers: 2
+
+instances:
+  - label: syn_c5_s40
+    source: synthetic
+    generator:
+      n_courses: 5
+      sections_per_course: 2
+      n_students: 40
+      courses_per_student: 2
+      n_rooms: 3
+      room_capacity: 18
+      class_limit: 18
+      n_periods: 3
+      seed: 11
+    induction:
+      method: capacity_tighten
+      parameter: 0.55
+      seed: 0
+
+methods: [proposed_mcs_owa]
+granularities: [two_level]
+lambdas: [0.0, 0.25, 0.5, 0.75, 1.0]
+diagnosis_method: deletion
+owa_scheme: decreasing
+
+budgets:
+  solve_time_limit_seconds: 30
+  call_time_limit_seconds: 20
+  diagnosis_budget_seconds: 240
+  repair_budget_seconds: 240
+  max_candidates: 6
+  duplicate_patience: 12
+
+repeats: 1

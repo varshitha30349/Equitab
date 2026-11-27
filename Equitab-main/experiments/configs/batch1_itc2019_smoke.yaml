@@ -1,0 +1,58 @@
+# PHASE 4B BATCH 1 -- SMOKE / EVALUATION GATE.
+#
+# The three smallest student-bearing official ITC-2019 instances through all
+# five methods, under the frozen Phase 4A protocol limits. Its purpose is to
+# validate the invariants in Phase 4B section 14 before the 28-instance matrix
+# is attempted; its rows are real benchmark measurements and are kept.
+#
+# NO INFEASIBILITY INDUCTION. The frozen protocol
+# (docs/itc2019-experimental-protocol.md) does not register an induction for
+# the benchmark batch, so these cells measure the official files exactly as
+# distributed. Whether the modeled constraint subset leaves them feasible is
+# itself a measurement (RQ1, RQ6), not an assumption.
+name: batch1_itc2019_smoke
+description: >
+  Phase 4B Batch 1 smoke gate: the three smallest student-bearing official
+  ITC-2019 instances, five methods, course-level diagnosis, frozen protocol
+  limits, no induction.
+
+seed: 0
+workers: 2
+overlap_encoding: hybrid
+
+instances:
+  - label: wbg-fal10
+    source: benchmark
+    path: data/itc2019/wbg-fal10.xml
+  - label: pu-cs-fal07
+    source: benchmark
+    path: data/itc2019/pu-cs-fal07.xml
+  - label: muni-fsps-spr17c
+    source: benchmark
+    path: data/itc2019/muni-fsps-spr17c.xml
+
+methods:
+  - b1_weighted_elastic
+  - b2_solver_default
+  - b3_min_cardinality_mcs
+  - b4_two_stage
+  - proposed_mcs_owa
+
+granularities: [course]
+lambdas: [0.0, 0.25, 0.5, 0.75, 1.0]
+diagnosis_method: deletion
+owa_scheme: decreasing
+
+# The frozen Phase 4A resource policy. These deliberately differ from
+# configs/benchmark_itc2019.yaml.template, which predates the protocol; the
+# protocol document is the controlling contract.
+budgets:
+  solve_time_limit_seconds: 60
+  call_time_limit_seconds: 30
+  construction_time_limit_seconds: 600
+  diagnosis_budget_seconds: 900
+  repair_budget_seconds: 600
+  max_candidates: 5
+  duplicate_patience: 3
+
+repeats: 1

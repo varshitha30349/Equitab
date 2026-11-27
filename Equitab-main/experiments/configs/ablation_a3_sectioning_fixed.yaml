@@ -1,0 +1,35 @@
+name: ablation_a3_sectioning_fixed
+description: >
+  A3 removes joint re-sectioning. Student-class variables are pinned to a
+  reference sectioning taken from the fully relaxed model before repair
+  selection, so a repair cannot move students between sections.
+
+ablation: a3_sectioning_fixed
+seed: 0
+workers: 2
+
+instances:
+  - label: syn_c5_s40
+    source: synthetic
+    generator:
+      n_courses: 5
+      sections_per_course: 2
+      n_students: 40
+      courses_per_student: 2
+      n_rooms: 3
+      room_capacity: 18
+      class_limit: 18
+      n_periods: 3
+      seed: 11
+    induction: {method: capacity_tighten, parameter: 0.55, seed: 0}
+
+methods: [proposed_mcs_owa]
+granularities: [course]
+lambdas: [0.5]
+budgets:
+  solve_time_limit_seconds: 30
+  call_time_limit_seconds: 20
+  diagnosis_budget_seconds: 240
+  repair_budget_seconds: 240
+  max_candidates: 6
+  duplicate_patience: 12

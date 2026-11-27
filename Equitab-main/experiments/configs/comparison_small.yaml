@@ -1,0 +1,63 @@
+name: comparison_small
+description: >
+  The five methods on one small synthetic instance made infeasible by capacity
+  tightening. Small enough to finish on 2 vCPUs, which also means its absolute
+  runtimes say nothing about larger instances.
+
+seed: 0
+workers: 2
+
+instances:
+  - label: syn_c4_s24
+    source: synthetic
+    generator:
+      n_courses: 4
+      sections_per_course: 2
+      n_students: 24
+      courses_per_student: 2
+      n_rooms: 3
+      room_capacity: 14
+      class_limit: 14
+      n_periods: 3
+      seed: 7
+    induction:
+      method: capacity_tighten
+      parameter: 0.5
+      seed: 0
+
+methods:
+  - b1_weighted_elastic
+  - b2_solver_default
+  - b3_min_cardinality_mcs
+  - b4_two_stage
+  - proposed_mcs_owa
+
+granularities: [course]
+lambdas: [0.5]
+diagnosis_method: deletion
+owa_scheme: decreasing
+
+attribution_constants:
+  theta_limit: 1.0
+  theta_room_capacity: 1.0
+  theta_availability: 1.0
+  theta_demand: 1.0
+
+# Tiered after the practice reported by Steiner et al. (CEJOR 2025) of pricing
+# an additional section far above a capacity overflow. A modelling choice,
+# recorded with every result, not a property of any institution.
+elastic_weights:
+  class_limit: 100
+  room_capacity: 200
+  availability: 50
+  course_demand: 1000
+
+budgets:
+  solve_time_limit_seconds: 20
+  call_time_limit_seconds: 15
+  diagnosis_budget_seconds: 120
+  repair_budget_seconds: 120
+  max_candidates: 5
+  duplicate_patience: 12
+
+repeats: 1

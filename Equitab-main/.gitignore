@@ -1,0 +1,38 @@
+# env
+.env
+.env.*
+!.env.example
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# node
+node_modules/
+dist/
+.vite/
+*.local
+
+# tooling
+.DS_Store
+.idea/
+.vscode/
+playwright-report/
+test-results/
+
+# research outputs kept out of git except the committed findings
+solver/results/*.log
+
+# redis dump, never part of the project
+dump.rdb
+
+# ITC-2019 official instance files: 285 MB of third-party competition data.
+# data/itc2019/SHA256SUMS pins the exact files results were measured against,
+# which is what makes a result traceable; the data itself is re-downloadable
+# and does not belong in a repository that lives in a synced folder.
+data/itc2019/*.xml
